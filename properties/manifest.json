@@ -424,7 +424,7 @@
       "suumo_url": "https://suumo.jp/ms/shinchiku/kanagawa/sc_kawasakishinakahara/nc_22104481/"
     },
     {
-            "id": "the-parkhouse-kameido",
+      "id": "the-parkhouse-kameido",
       "status": "販売中",
       "name": "ザ・パークハウス亀戸",
       "price": 102900000,
@@ -1483,6 +1483,224 @@
       "line_url": "https://lin.ee/ntcemZY",
       "suumo_url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_22100300/"
     },
-    {"id":"haines-meguro","status":"販売中","name":"ハイネス目黒","price":97900000,"layout":"3LDK+WIC","area_m2":82.22,"area_registered_m2":77.62,"balcony_m2":10.54,"floor":9,"total_floors":9,"direction":"南東","built":"1979-10","address":"東京都目黒区下目黒2丁目","map_query":"ハイネス目黒 東京都目黒区下目黒2-8-2","access":[{"line":"JR山手線","station":"目黒","walk_min":7},{"line":"東急目黒線","station":"目黒","walk_min":7},{"line":"東京メトロ南北線","station":"目黒","walk_min":7},{"line":"都営三田線","station":"目黒","walk_min":7},{"line":"東急目黒線","station":"不動前","walk_min":9}],"management_fee":14000,"repair_reserve":18170,"total_units":128,"delivery":"相談（居住中・2027年2月末引渡し目安）","restrictions":null,"extra_rows":[["現況","居住中"],["ペット飼育","不可"]],"features":["目黒駅徒歩7分・4路線利用可","最上階・南東向き","2014年7月リノベーション済み","2026年11月サッシ交換済み","LDK約19.5帖","目黒川の桜並木方面の眺望","ウォークインクローゼット","総戸数128戸"],"comment":"「目黒」駅徒歩7分、4路線利用可。9階建の最上階・南東向き、専有面積82.22㎡の3LDKです。\n\n\n■JR山手線・東急目黒線・東京メトロ南北線・都営三田線「目黒」駅 徒歩7分。東急目黒線「不動前」駅も徒歩9分です。\n■目黒駅からは品川・新橋・東京方面、渋谷・新宿方面へ乗り換えなしで移動できます。\n\n\n■LDK約19.5帖。バルコニーに面した開口部が広く、最上階のため目黒川の桜並木方面への眺望があります。春は桜も望めます。\n■主寝室は約7.0帖で、ウォークインクローゼット付きです。\n■2014年7月にリノベーション済み（水回り・床・クロス一新）。2026年11月にはサッシ交換も行われています。\n■総戸数128戸、バルコニー面積10.54㎡。\n\n\n居住中のため、内見は事前のご予約をお願いしています。引渡しは2027年2月末を目安にご相談ください。","transaction_type":"専属専任媒介","broker":{"license":"東京都知事（1）第112752号","name":"株式会社スピアード"},"photos":[{"caption":"外観","src":"properties/haines-meguro/01.jpg"},{"caption":"間取図","src":"properties/haines-meguro/02.jpg"},{"caption":"リビング","src":"properties/haines-meguro/03.jpg"},{"caption":"リビング","src":"properties/haines-meguro/04.jpg"},{"caption":"リビング","src":"properties/haines-meguro/05.jpg"},{"caption":"リビング","src":"properties/haines-meguro/06.jpg"},{"caption":"眺望（バルコニーから）","src":"properties/haines-meguro/07.jpg"},{"caption":"眺望（目黒川方面）","src":"properties/haines-meguro/08.jpg"},{"caption":"キッチン","src":"properties/haines-meguro/09.jpg"},{"caption":"キッチン","src":"properties/haines-meguro/10.jpg"},{"caption":"浴室","src":"properties/haines-meguro/11.jpg"},{"caption":"洗面室","src":"properties/haines-meguro/12.jpg"},{"caption":"トイレ","src":"properties/haines-meguro/13.jpg"},{"caption":"洋室","src":"properties/haines-meguro/14.jpg"},{"caption":"洋室（主寝室）","src":"properties/haines-meguro/15.jpg"},{"caption":"ウォークインクローゼット","src":"properties/haines-meguro/16.jpg"},{"caption":"洋室","src":"properties/haines-meguro/17.jpg"}],"photos_note":"室内写真はAI加工により家具・生活用品等を消去しています（2026年11月撮影）。"}
+    {
+      "id": "haines-meguro",
+      "status": "販売中",
+      "name": "ハイネス目黒",
+      "price": 97900000,
+      "layout": "3LDK+WIC",
+      "area_m2": 82.22,
+      "area_registered_m2": 77.62,
+      "balcony_m2": 10.54,
+      "floor": 9,
+      "total_floors": 9,
+      "direction": "南東",
+      "built": "1979-10",
+      "address": "東京都目黒区下目黒2丁目",
+      "map_query": "ハイネス目黒 東京都目黒区下目黒2-8-2",
+      "access": [
+        {
+          "line": "JR山手線",
+          "station": "目黒",
+          "walk_min": 7
+        },
+        {
+          "line": "東急目黒線",
+          "station": "目黒",
+          "walk_min": 7
+        },
+        {
+          "line": "東京メトロ南北線",
+          "station": "目黒",
+          "walk_min": 7
+        },
+        {
+          "line": "都営三田線",
+          "station": "目黒",
+          "walk_min": 7
+        },
+        {
+          "line": "東急目黒線",
+          "station": "不動前",
+          "walk_min": 9
+        }
+      ],
+      "management_fee": 14000,
+      "repair_reserve": 18170,
+      "total_units": 128,
+      "delivery": "相談（居住中・2027年2月末引渡し目安）",
+      "restrictions": null,
+      "extra_rows": [
+        [
+          "現況",
+          "居住中"
+        ],
+        [
+          "ペット飼育",
+          "不可"
+        ]
+      ],
+      "features": [
+        "目黒駅徒歩7分・4路線利用可",
+        "最上階・南東向き",
+        "2014年7月リノベーション済み",
+        "2026年11月サッシ交換済み",
+        "LDK約19.5帖",
+        "目黒川の桜並木方面の眺望",
+        "ウォークインクローゼット",
+        "総戸数128戸"
+      ],
+      "comment": "「目黒」駅徒歩7分、4路線利用可。9階建の最上階・南東向き、専有面積82.22㎡の3LDKです。\n\n\n■JR山手線・東急目黒線・東京メトロ南北線・都営三田線「目黒」駅 徒歩7分。東急目黒線「不動前」駅も徒歩9分です。\n■目黒駅からは品川・新橋・東京方面、渋谷・新宿方面へ乗り換えなしで移動できます。\n\n\n■LDK約19.5帖。バルコニーに面した開口部が広く、最上階のため目黒川の桜並木方面への眺望があります。春は桜も望めます。\n■主寝室は約7.0帖で、ウォークインクローゼット付きです。\n■2014年7月にリノベーション済み（水回り・床・クロス一新）。2026年11月にはサッシ交換も行われています。\n■総戸数128戸、バルコニー面積10.54㎡。\n\n\n居住中のため、内見は事前のご予約をお願いしています。引渡しは2027年2月末を目安にご相談ください。",
+      "transaction_type": "専属専任媒介",
+      "broker": {
+        "license": "東京都知事（1）第112752号",
+        "name": "株式会社スピアード"
+      },
+      "photos": [
+        {
+          "caption": "外観",
+          "src": "properties/haines-meguro/01.jpg"
+        },
+        {
+          "caption": "間取図",
+          "src": "properties/haines-meguro/02.jpg"
+        },
+        {
+          "caption": "リビング",
+          "src": "properties/haines-meguro/03.jpg"
+        },
+        {
+          "caption": "リビング",
+          "src": "properties/haines-meguro/04.jpg"
+        },
+        {
+          "caption": "リビング",
+          "src": "properties/haines-meguro/05.jpg"
+        },
+        {
+          "caption": "リビング",
+          "src": "properties/haines-meguro/06.jpg"
+        },
+        {
+          "caption": "眺望（バルコニーから）",
+          "src": "properties/haines-meguro/07.jpg"
+        },
+        {
+          "caption": "眺望（目黒川方面）",
+          "src": "properties/haines-meguro/08.jpg"
+        },
+        {
+          "caption": "キッチン",
+          "src": "properties/haines-meguro/09.jpg"
+        },
+        {
+          "caption": "キッチン",
+          "src": "properties/haines-meguro/10.jpg"
+        },
+        {
+          "caption": "浴室",
+          "src": "properties/haines-meguro/11.jpg"
+        },
+        {
+          "caption": "洗面室",
+          "src": "properties/haines-meguro/12.jpg"
+        },
+        {
+          "caption": "トイレ",
+          "src": "properties/haines-meguro/13.jpg"
+        },
+        {
+          "caption": "洋室",
+          "src": "properties/haines-meguro/14.jpg"
+        },
+        {
+          "caption": "洋室（主寝室）",
+          "src": "properties/haines-meguro/15.jpg"
+        },
+        {
+          "caption": "ウォークインクローゼット",
+          "src": "properties/haines-meguro/16.jpg"
+        },
+        {
+          "caption": "洋室",
+          "src": "properties/haines-meguro/17.jpg"
+        }
+      ],
+      "photos_note": "室内写真はAI加工により家具・生活用品等を消去しています（2026年11月撮影）。"
+    },
+    {
+      "id": "the-toyomi-tower-west",
+      "status": "販売中",
+      "name": "ザ・豊海タワー マリン＆スカイ WEST",
+      "price": 95000000,
+      "layout": "1LDK＋WIC＋SIC",
+      "area_m2": 40.01,
+      "balcony_m2": 11.36,
+      "floor": 33,
+      "total_floors": 53,
+      "structure": "鉄筋コンクリート造（一部鉄骨造・制振構造）",
+      "direction": "北東",
+      "built": "2026-11",
+      "address": "東京都中央区豊海町",
+      "map_query": "ザ・豊海タワー マリン＆スカイ 東京都中央区豊海町41",
+      "access": [
+        {
+          "line": "都営大江戸線",
+          "station": "勝どき",
+          "walk_min": 10
+        }
+      ],
+      "management_fee": 15920,
+      "repair_reserve": 6920,
+      "other_fees": "インターネット使用料：715円／月",
+      "total_units": 2046,
+      "land_rights": "所有権",
+      "management": "全部委託・常駐",
+      "delivery": "2027年11月頃予定",
+      "restrictions": null,
+      "extra_rows": [
+        [
+          "現況",
+          "未完成（建築中・新築未入居）"
+        ],
+        [
+          "ペット",
+          "可（規約による細則有）"
+        ],
+        [
+          "用途地域",
+          "準工業地域"
+        ],
+        [
+          "管理会社",
+          "三井不動産レジデンシャルサービス"
+        ]
+      ],
+      "features": [
+        "都営大江戸線「勝どき」駅 徒歩10分",
+        "53階建の33階・北東向き",
+        "2026年11月竣工予定・新築未入居",
+        "総戸数2,046戸の大規模タワー",
+        "LDK約10.7帖＋洋室約5.3帖",
+        "バルコニー面積11.36㎡",
+        "WIC・SICで収納充実",
+        "制振構造"
+      ],
+      "comment": "都営大江戸線「勝どき」駅徒歩10分。総戸数2,046戸、53階建の大規模タワーマンション「ザ・豊海タワー マリン＆スカイ」WESTウイングの33階、1LDK＋WIC＋SIC・40.01㎡です。2026年11月下旬竣工予定の新築未入居物件です。\n\n【アクセス】\n■都営大江戸線「勝どき」駅 徒歩10分。大手町・新宿方面へ乗り換えなしで移動できます。\n\n【住戸】\n■LDK約10.7帖＋キッチン約3.0帖、洋室約5.3帖。バルコニー面積11.36㎡です。\n■ウォークインクローゼットとシューズインクローゼット（約1.1帖）があり、収納を確保しています。\n■RC造（一部鉄骨造）の制振構造です。\n\n建築中のため内覧はできません。引渡しは2027年11月頃の予定です。",
+      "transaction_type": "専任媒介",
+      "broker": {
+        "license": "東京都知事（1）第112752号",
+        "name": "株式会社スピアード"
+      },
+      "photos": [
+        {
+          "caption": "間取図",
+          "src": "properties/the-toyomi-tower-west/01.jpg"
+        }
+      ],
+      "photos_note": "間取図は分譲時の図面をもとに作成しています。",
+      "seo_title": "ザ・豊海タワー マリン＆スカイ WEST 33階 1LDK＋WIC＋SIC 9,500万円｜株式会社スピアード",
+      "seo_description": "ザ・豊海タワー マリン＆スカイ WESTウイングの販売情報。33階・1LDK＋WIC＋SIC・40.01㎡、価格9,500万円。都営大江戸線「勝どき」駅 徒歩10分。2026年11月竣工予定の新築未入居。株式会社スピアードが専任媒介で仲介します。"
+    }
   ]
 }
