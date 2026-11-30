@@ -533,6 +533,8 @@ a.hm-res{ display:block; color:inherit; text-decoration:none; }
 .flow-text{ font-size:.92rem; line-height:1.95; color:var(--sp-text); margin:0; }
 .flow-illus{ height:52px; display:flex; align-items:flex-start; margin:-6px 0 12px; }
 .flow-illus svg{ height:46px; width:auto; max-width:72px; }
+.flow-chips{ list-style:none; margin:14px 0 0; padding:0; display:flex; flex-wrap:wrap; gap:6px; }
+.flow-chips li{ font-size:.72rem; font-weight:600; color:var(--sp-navy-dark); background:#f7f3ea; border:1px solid var(--sp-beige); border-radius:999px; padding:3px 10px; line-height:1.6; }
 .flow-online{ display:flex; align-items:center; gap:16px; max-width:760px; margin:26px auto 0; background:#f7f3ea; border:1px solid var(--sp-beige); border-radius:12px; padding:16px 22px; }
 .flow-online svg{ height:38px; width:auto; min-width:52px; }
 .flow-online-text{ font-size:.92rem; line-height:1.9; color:var(--sp-navy-dark); margin:0; font-weight:600; }
