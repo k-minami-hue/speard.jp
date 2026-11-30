@@ -1,6 +1,28 @@
 {
  "columns": [
   {
+   "id": "kosugi-urenai-minaoshi",
+   "category": "sell",
+   "tags": [
+    "売却編"
+   ],
+   "tag": "売却編",
+   "title": "武蔵小杉のタワマンが売れないときの見直し——問い合わせ・内見・申込みのどこで止まっているかで直すところが変わる",
+   "date": "2026.11.30",
+   "hero": "/columns/hero/kosugi-urenai-minaoshi.jpg",
+   "thumb": "/columns/hero/kosugi-urenai-minaoshi-thumb.jpg",
+   "file": "columns/sale/column_kosugi_urenai_minaoshi.html",
+   "description": "武蔵小杉のタワマンが売れないときは、問い合わせ・内見・申込みのどの段階で止まっているかを先に切り分ける。坪単価573万円の相場と70㎡の試算、待つ費用と値下げの手取りの比較、専任媒介3か月の見直しと買取の考え方を整理する。",
+   "seo_title": "武蔵小杉のタワマンが売れない｜原因の切り分けと値下げの幅",
+   "hero_credit": {
+    "author": "インターネット川崎ガイド",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/deed.ja",
+    "source": "https://commons.wikimedia.org/wiki/File%3A%E6%AD%A6%E8%94%B5%E5%B0%8F%E6%9D%89%E9%A7%85%E6%9D%B1%E5%8F%A3_-_panoramio.jpg",
+    "caption": "武蔵小杉駅東口"
+   }
+  },
+  {
    "id": "tetsukekin-kaiyaku",
    "category": "buy",
    "tags": [
