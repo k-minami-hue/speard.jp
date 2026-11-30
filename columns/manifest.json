@@ -1,6 +1,66 @@
 {
  "columns": [
   {
+   "id": "chukai-kaitori",
+   "category": "sell",
+   "tags": [
+    "売却編"
+   ],
+   "tag": "売却編",
+   "title": "仲介と買取、どちらが得かは手残りで比べる",
+   "date": "2026.11.30",
+   "hero": "/columns/hero/kaitori-chukai.jpg",
+   "thumb": "/columns/hero/kaitori-chukai-thumb.jpg",
+   "file": "columns/sale/column_chukai_kaitori.html",
+   "description": "マンションを売るとき、仲介と買取のどちらが得かは手残りで比べる。仲介手数料と売却までの期間、買取の価格の決まり方を同じ条件で試算し、急ぐ理由がある場合とない場合で選び方がどう変わるかを整理する。",
+   "seo_title": "仲介と買取はどちらが得か｜手残りで比べるマンション売却"
+  },
+  {
+   "id": "denshi-keiyaku",
+   "category": "buy",
+   "tags": [
+    "購入編"
+   ],
+   "tag": "購入編",
+   "title": "電子契約とIT重説で、不動産売買はどう変わるか",
+   "date": "2026.11.30",
+   "hero": "/columns/hero/baikai-keiyaku.jpg",
+   "thumb": "/columns/hero/baikai-keiyaku-thumb.jpg",
+   "file": "columns/purchase/column_denshi_keiyaku.html",
+   "description": "不動産売買の重要事項説明と契約は、来店しなくてもオンラインで完結できる。2022年の宅地建物取引業法改正で解禁された書面の電子交付、電子契約で印紙税が不要になる理由、本人確認とデータ保管の注意点を整理する。",
+   "seo_title": "電子契約とIT重説とは｜不動産売買のオンライン手続きと印紙税"
+  },
+  {
+   "id": "kuriage-hensai",
+   "category": "sell",
+   "tags": [
+    "売却編"
+   ],
+   "tag": "売却編",
+   "title": "繰上返済は、買い替えや売却の前にやるべきか",
+   "date": "2026.11.30",
+   "hero": "/columns/hero/loan-kojo.jpg",
+   "thumb": "/columns/hero/loan-kojo-thumb.jpg",
+   "file": "columns/sale/column_kuriage_hensai.html",
+   "description": "売却や買い替えの前に住宅ローンを繰上返済しても、決済日に全額返すため手残りはほぼ変わらない。残高3,000万円・金利1パーセントで100万円を返したときの利息軽減額を試算し、やるべきケースとやらないほうがいいケースを分ける。",
+   "seo_title": "繰上返済は売却・買い替え前にやるべきか｜利息軽減額の試算"
+  },
+  {
+   "id": "shakuchi-mansion",
+   "category": "buy",
+   "tags": [
+    "購入編"
+   ],
+   "tag": "購入編",
+   "title": "借地権マンションは買っていいか——地代・更新料・出口の注意点",
+   "date": "2026.11.30",
+   "hero": "/columns/hero/chikugo-tawaman.jpg",
+   "thumb": "/columns/hero/chikugo-tawaman-thumb.jpg",
+   "file": "columns/purchase/column_shakuchi.html",
+   "description": "借地権マンションは所有権より安く買える一方、地代と更新料が続き、残存期間が短いほど融資と買い手が絞られる。旧法借地権と定期借地権の違い、月々の支出の比較、売るときの出口まで含めて買っていい条件を整理する。",
+   "seo_title": "借地権マンションは買っていいか｜地代・更新料・融資と出口"
+  },
+  {
    "id": "kosugi-urenai-minaoshi",
    "category": "sell",
    "tags": [
