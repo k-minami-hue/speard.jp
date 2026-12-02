@@ -1,6 +1,21 @@
 {
  "columns": [
   {
+   "id": "atamakin",
+   "category": "buy",
+   "tags": [
+    "購入編"
+   ],
+   "tag": "購入編",
+   "title": "中古マンションの頭金はいくら入れるか——8,000万円の例で、1割・2割・ゼロを返済と売却の手残りで比べる",
+   "date": "2026.12.03",
+   "hero": "/columns/hero/atamakin.jpg",
+   "thumb": "/columns/hero/atamakin-thumb.jpg",
+   "file": "columns/purchase/column_atamakin.html",
+   "description": "中古マンションの頭金はいくら入れるか。価格8,000万円で頭金ゼロ・1割・2割を比べ、毎月の返済、手元に残る現金、5年後に売ったときの残債との差を試算。融資率9割超の金利上乗せと住宅ローン控除への影響、頭金の決め方も整理する。",
+   "seo_title": "中古マンションの頭金はいくら？1割・2割・ゼロを比較"
+  },
+  {
    "id": "chukai-kaitori",
    "category": "sell",
    "tags": [
