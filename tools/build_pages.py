@@ -777,12 +777,13 @@ def prop_card(p, stats=True):
     price = '<span class="prop-sold-label">成約済</span>' if sold else f'<span class="prop-price">{p_price(p.get("price"))}</span>' + (f'<span class="prop-tsubo">{p_tsubo(p)}</span>' if p_tsubo(p) else '')
     acc = p_access((p.get('access') or [None])[0])
     suumo = f'<a class="prop-link-suumo" href="{esc(p["suumo_url"])}" target="_blank" rel="noopener">SUUMOで見る <span aria-hidden="true">↗</span></a>' if p.get('suumo_url') and not sold else ''
+    athome = f'<a class="prop-link-suumo" href="{esc(p["athome_url"])}" target="_blank" rel="noopener">アットホームで見る <span aria-hidden="true">↗</span></a>' if p.get('athome_url') and not sold else ''
     return (f'<div class="prop-card{" is-sold" if sold else ""}"><a class="prop-main" href="/properties/{p["id"]}/">'
             f'<div class="prop-thumb"><span class="prop-status {STATUS_CLASS.get(p.get("status"), "ps-selling")}">{esc(p.get("status"))}</span>{img}</div>'
             f'<div class="prop-body"><div class="prop-name">{esc(p["name"])}</div><div class="prop-price-row">{price}</div>'
             f'<div class="prop-spec"><span>{esc(p.get("layout"))}</span><span>{p_area(p.get("area_m2"))}</span><span>{p_floor(p)}</span></div>'
             f'<div class="prop-access">{esc(acc)}</div>{p_stats(p["id"], card=True) if stats and not sold else ""}</div></a>'
-            f'<div class="prop-links"><a class="prop-link-detail" href="/properties/{p["id"]}/">詳細を見る →</a>{suumo}</div></div>')
+            f'<div class="prop-links"><a class="prop-link-detail" href="/properties/{p["id"]}/">詳細を見る →</a>{suumo}{athome}</div></div>')
 
 def build_sell_props(props):
     """売却ページ（sell.html）の <!-- PROPS:sell --> 〜 <!-- /PROPS --> に、トップページと同じ販売中の物件カードを入れる。
@@ -933,6 +934,7 @@ m.addEventListener('click',function(){{window.open(P[i].src,'_blank');}});show(0
     </div>
     {'<div class="prop-sold-notice">本物件は成約済です。同マンション・近隣の類似物件のご紹介を承ります。</div>' if sold else ''}
     {f'<a class="prop-btn prop-btn-suumo" href="{esc(p["suumo_url"])}" target="_blank" rel="noopener">SUUMOで詳細を見る <span aria-hidden="true">↗</span></a>' if p.get('suumo_url') and not sold else ''}
+    {f'<a class="prop-btn prop-btn-suumo" href="{esc(p["athome_url"])}" target="_blank" rel="noopener">アットホームで詳細を見る <span aria-hidden="true">↗</span></a>' if p.get('athome_url') and not sold else ''}
     {side_btns}
     <a class="prop-btn {'prop-btn-contact' if sold else 'prop-btn-sub'}" href="{contact}">{'類似物件について問い合わせる' if sold else 'その他のお問い合わせ'}</a>
     <a class="prop-btn prop-btn-line" href="{p.get('line_url') or LINE_URL}" target="_blank" rel="noopener">{LINE_SVG}公式LINEで相談する</a>

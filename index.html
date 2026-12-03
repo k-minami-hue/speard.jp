@@ -1174,7 +1174,7 @@ var to=m[h]||(h.indexOf('column-')===0?'/columns/'+h.slice(7)+'/':h.indexOf('pro
     }
 
 </style>
-<link rel="stylesheet" href="/assets/site.css?v=20261130b">
+<link rel="stylesheet" href="/assets/site.css?v=20261203athome">
 <style>.hero-en,.hero-title,.hero-sub,.hero-btns,.hero-trust{opacity:1!important;transform:none!important;animation:none!important}.hero-sub{color:rgba(255,255,255,.9)!important;font-size:1rem!important}.hero-trust{color:rgba(255,255,255,.92)!important}.hero-trust a{color:inherit;text-decoration:underline;text-underline-offset:3px}@media(max-width:640px){.hero-sub{font-size:.92rem!important}}</style>
 
 <!-- Google tag (gtag.js) -->
@@ -2927,6 +2927,7 @@ var to=m[h]||(h.indexOf('column-')===0?'/columns/'+h.slice(7)+'/':h.indexOf('pro
         </div>
         <div id="pd-sold-notice"></div>
         <a class="prop-btn prop-btn-suumo" id="pd-suumo" href="#" target="_blank" rel="noopener">SUUMOで詳細を見る <span aria-hidden="true">↗</span></a>
+        <a class="prop-btn prop-btn-suumo" id="pd-athome" href="#" target="_blank" rel="noopener" style="display:none">アットホームで詳細を見る <span aria-hidden="true">↗</span></a>
         <a class="prop-btn prop-btn-contact" id="pd-contact" href="#contact">この物件について問い合わせる</a>
         <a class="prop-btn prop-btn-line" href="https://line.me/R/ti/p/%40xef5208i" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>公式LINEで相談する</a>
       </aside>
@@ -3550,6 +3551,7 @@ function propCardHtml(p) {
       : '<span class="prop-price">' + propFormatPrice(p.price) + '</span>' + (propTsuboLabel(p) ? '<span class="prop-tsubo">' + propTsuboLabel(p) + '</span>' : '');
     const acc = Array.isArray(p.access) && p.access[0] ? propAccessText(p.access[0]) : '';
     const suumo = (p.suumo_url && !sold) ? '<a class="prop-link-suumo" href="' + propEsc(p.suumo_url) + '" target="_blank" rel="noopener">SUUMOで見る <span aria-hidden="true">↗</span></a>' : '';
+    const athome = (p.athome_url && !sold) ? '<a class="prop-link-suumo" href="' + propEsc(p.athome_url) + '" target="_blank" rel="noopener">アットホームで見る <span aria-hidden="true">↗</span></a>' : '';
     return '<div class="prop-card' + (sold ? ' is-sold' : '') + '"><a class="prop-main" href="/properties/' + propEsc(p.id) + '/">' +
       '<div class="prop-thumb"><span class="prop-status ' + (PROP_STATUS_CLASS[p.status] || 'ps-selling') + '">' + propEsc(p.status) + '</span>' + propThumbHtml(p) + '</div>' +
       '<div class="prop-body">' +
@@ -3558,7 +3560,7 @@ function propCardHtml(p) {
         '<div class="prop-spec"><span>' + propEsc(p.layout) + '</span><span>' + propArea(p.area_m2) + '</span><span>' + propFloor(p) + '</span></div>' +
         '<div class="prop-access">' + propEsc(acc) + '</div>' +
       '</div></a>' +
-      '<div class="prop-links"><a class="prop-link-detail" href="/properties/' + propEsc(p.id) + '/">詳細を見る →</a>' + suumo + '</div></div>';
+      '<div class="prop-links"><a class="prop-link-detail" href="/properties/' + propEsc(p.id) + '/">詳細を見る →</a>' + suumo + athome + '</div></div>';
   }
 }
 
@@ -3680,6 +3682,11 @@ async function showPropertyDetail(id, noPush) {
   if (suumo) {
     if (p.suumo_url && !sold) { suumo.href = p.suumo_url; suumo.style.display = ''; }
     else suumo.style.display = 'none';
+  }
+  const athome = document.getElementById('pd-athome');
+  if (athome) {
+    if (p.athome_url && !sold) { athome.href = p.athome_url; athome.style.display = ''; }
+    else athome.style.display = 'none';
   }
   ['pd-contact', 'pd-contact-bottom'].forEach(k => {
     const a = document.getElementById(k);
