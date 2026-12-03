@@ -564,7 +564,8 @@ a.hm-res{ display:block; color:inherit; text-decoration:none; }
 .prop-link-suumo{ font-size:.8rem; font-weight:700; color:var(--sp-navy-dark,#0d2238); border:1.5px solid var(--sp-navy-dark,#0d2238); border-radius:999px; padding:6px 14px; text-decoration:none; white-space:nowrap; transition:background .2s,color .2s; }
 .prop-link-suumo:hover{ background:var(--sp-navy-dark,#0d2238); color:#fff; }
 @media (max-width:600px){
-  .prop-links{ padding:10px 10px 12px; }
-  .prop-link-detail{ font-size:.7rem; }
-  .prop-link-suumo{ font-size:.68rem; padding:5px 9px; }
+  .prop-card,.prop-main,.prop-links{ min-width:0; }
+  .prop-links{ padding:10px 10px 12px; flex-direction:column; align-items:stretch; gap:8px; }
+  .prop-link-detail{ font-size:.72rem; text-align:center; }
+  .prop-link-suumo{ font-size:.72rem; padding:7px 9px; text-align:center; }
 }
