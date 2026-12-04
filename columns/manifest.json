@@ -1,6 +1,21 @@
 {
  "columns": [
   {
+   "id": "baikyaku-chukai-tesuryo",
+   "category": "sell",
+   "tags": [
+    "売却編"
+   ],
+   "tag": "売却編",
+   "title": "マンション売却の仲介手数料はいくらか——上限の計算式と、半額をうたう会社の見方を6,000万円の例で",
+   "date": "2026.12.04",
+   "hero": "/columns/hero/baikyaku-chukai-tesuryo.jpg",
+   "thumb": "/columns/hero/baikyaku-chukai-tesuryo-thumb.jpg",
+   "file": "columns/sale/column_baikyaku_chukai_tesuryo.html",
+   "description": "マンション売却の仲介手数料の上限は、売却価格×3%＋6万円に消費税。6,000万円なら204.6万円。価格別の早見表、払う時期、半額をうたう会社を成約価格の差で比べる方法、片手と両手の違い、買取との比較を整理する。",
+   "seo_title": "マンション売却の仲介手数料はいくら？上限の計算と割引の注意点"
+  },
+  {
    "id": "atamakin",
    "category": "buy",
    "tags": [
