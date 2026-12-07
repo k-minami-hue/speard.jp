@@ -1,0 +1,146 @@
+﻿<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>おすすめ物件リスト</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif; background:#f4f5f7; color:#222; line-height:1.6; }
+header { background:#122954; color:#fff; padding:28px 16px 22px; text-align:center; }
+header h1 { font-size:22px; letter-spacing:.08em; font-weight:700; }
+header .sub { margin-top:6px; font-size:13px; color:#d8c690; }
+header .meta { margin-top:4px; font-size:12px; color:#b9c2d4; }
+main { max-width:1080px; margin:0 auto; padding:8px 12px 40px; }
+.area { margin-top:26px; }
+.area-title { font-size:18px; color:#122954; border-left:5px solid #C7A34D; padding:4px 0 4px 10px; margin-bottom:14px; }
+.cards { display:grid; grid-template-columns:1fr; gap:14px; }
+@media (min-width:760px) { .cards { grid-template-columns:1fr 1fr; } header h1 { font-size:26px; } }
+.card { background:#fff; border:1px solid #dde1e8; border-radius:10px; padding:16px; box-shadow:0 1px 3px rgba(18,41,84,.06); }
+.card-head { display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
+.badge { display:inline-block; width:26px; height:26px; line-height:26px; text-align:center; border-radius:6px; color:#fff; font-weight:700; font-size:15px; flex:none; }
+.badge-A { background:#122954; }
+.badge-B { background:#C7A24D; }
+.badge-C { background:#999999; }
+.num { display:inline-block; min-width:26px; height:26px; line-height:23px; text-align:center; border-radius:50%; border:2px solid #122954; color:#122954; background:#fff; font-weight:700; font-size:13px; padding:0 3px; flex:none; }
+.pname { font-size:16px; font-weight:700; color:#122954; }
+.tag { font-size:11px; font-weight:700; color:#fff; border-radius:4px; padding:2px 7px; }
+.tag-x1 { background:#C7A34D; }
+.tag-x2 { background:#b03a2e; }
+.price-row { margin-top:10px; display:flex; align-items:baseline; gap:6px; flex-wrap:wrap; }
+.price { font-size:28px; font-weight:800; color:#122954; }
+.price-unit { font-size:14px; font-weight:700; color:#122954; }
+.tsubo { margin-left:auto; font-size:12px; color:#666; }
+.yield { margin-top:8px; font-size:15px; font-weight:700; color:#122954; }
+.specs { margin-top:10px; display:grid; grid-template-columns:1fr 1fr; gap:6px 14px; font-size:13px; }
+.specs div { display:flex; gap:8px; border-bottom:1px dotted #e2e5ea; padding-bottom:4px; }
+.specs dt { color:#8a8f98; flex:none; font-size:12px; padding-top:1px; }
+.specs dd { font-weight:600; }
+.total { margin-top:12px; background:#f0f2f7; border-radius:8px; padding:9px 12px; font-size:14px; color:#122954; }
+.total strong { font-size:17px; }
+.total-note { font-size:11px; color:#777; margin-left:6px; }
+.plan { margin-top:12px; }
+.plan a { display:block; }
+.plan img { width:100%; height:auto; display:block; border:1px solid #dde1e8; border-radius:8px; background:#fff; }
+.points { margin-top:12px; font-size:13px; }
+.points p { margin-top:6px; }
+.pt-label { display:inline-block; font-size:11px; font-weight:700; color:#fff; background:#122954; border-radius:4px; padding:1px 7px; margin-right:7px; vertical-align:2px; }
+.weak .pt-label { background:#999; }
+.btns { margin-top:14px; display:flex; gap:8px; flex-wrap:wrap; }
+.btn { flex:1; min-width:96px; text-align:center; text-decoration:none; font-size:13px; font-weight:700; border-radius:8px; padding:10px 6px; }
+.btn-suumo { background:#122954; color:#fff; }
+.btn-rakumachi { background:#122954; color:#fff; }
+.btn-page { background:#fff; color:#122954; border:2px solid #122954; }
+.btn-athome { background:#fff; color:#122954; border:2px solid #122954; }
+.btn-plan { background:#fff; color:#122954; border:2px solid #122954; }
+.btn-map { background:#fff; color:#8a6d1f; border:2px solid #C7A34D; }
+.tabbar { position:sticky; top:0; z-index:10; background:#f4f5f7; display:flex; gap:8px; max-width:1080px; margin:0 auto; padding:12px 12px 6px; }
+.tab-btn { flex:1; appearance:none; -webkit-appearance:none; border:2px solid #122954; background:#fff; color:#122954; font-family:inherit; font-size:15px; font-weight:700; border-radius:8px; padding:12px 6px; cursor:pointer; }
+.tab-btn .tab-count { display:inline-block; font-size:12px; font-weight:700; background:#C7A34D; color:#fff; border-radius:10px; padding:1px 8px; margin-left:4px; vertical-align:2px; }
+.tab-btn.tab-active { background:#122954; color:#fff; }
+footer { text-align:center; font-size:11px; color:#999; padding:18px 12px 30px; }
+.note { max-width:1080px; margin:14px auto 0; padding:0 12px; font-size:12px; color:#777; }
+.error { max-width:1080px; margin:30px auto 0; padding:0 12px; font-size:14px; color:#b03a2e; text-align:center; }
+</style>
+</head>
+<body>
+<header>
+<h1>おすすめ物件リスト</h1>
+<? if (areaLine) { ?><p class="sub"><?!= areaLine ?></p><? } ?>
+<p class="meta">更新日：<?!= updatedLabel ?> 掲載 <?!= totalCount ?>件<?!= rankNote ?></p>
+</header>
+<? if (errorMessage) { ?>
+<p class="error"><?!= errorMessage ?></p>
+<? } else { ?>
+<? if (areas.length > 0) { ?>
+<nav class="tabbar">
+<? for (var a = 0; a < areas.length; a++) { var area = areas[a]; var shortName = area.name; if (shortName.indexOf('城南') >= 0) { shortName = '城南'; } else if (shortName.indexOf('川崎') >= 0) { shortName = '川崎'; } else if (shortName.indexOf('湾岸') >= 0) { shortName = '湾岸'; } ?>
+<button type="button" class="tab-btn<? if (a === 0) { ?> tab-active<? } ?>" data-idx="<?!= a ?>"><?!= shortName ?><span class="tab-count"><?!= area.props.length ?></span></button>
+<? } ?>
+</nav>
+<? } ?>
+<? if (showNote) { ?>
+<p class="note">月額合計は、ローン返済（50年・金利1.4％・頭金なし・諸費用7％込み）＋管理費＋修繕積立金の合計です。価格は万円単位で表示しています。</p>
+<? } ?>
+<main>
+<? for (var a = 0; a < areas.length; a++) { var area = areas[a]; ?>
+<section class="area"<? if (a > 0) { ?> style="display:none"<? } ?>>
+<h2 class="area-title"><?!= area.name ?></h2>
+<div class="cards">
+<? for (var i = 0; i < area.props.length; i++) { var p = area.props[i]; ?>
+<article class="card">
+<div class="card-head"><span class="num"><?!= i + 1 ?></span><span class="badge badge-<?!= p.rank ?>"><?!= p.rank ?></span><h3 class="pname"><?!= p.name ?></h3><? for (var t = 0; t < p.tags.length; t++) { ?><span class="tag <?!= p.tags[t].cls ?>"><?!= p.tags[t].label ?></span><? } ?></div>
+<div class="price-row"><span class="price"><?!= p.price ?></span><span class="price-unit">万円</span><span class="tsubo"><?!= p.tsuboLabel ?> <?!= p.tsubo ?>万円/坪</span></div>
+<? if (p.subLine) { ?>
+<p class="yield"><?!= p.subLine ?></p>
+<? } ?>
+<dl class="specs">
+<? for (var s = 0; s < p.specs.length; s++) { ?>
+<div><dt><?!= p.specs[s].label ?></dt><dd><?!= p.specs[s].value ?></dd></div>
+<? } ?>
+</dl>
+<div class="total"><?!= p.totalLabel ?> <strong><?!= p.total ?>円</strong><? if (p.totalNote) { ?><span class="total-note"><?!= p.totalNote ?></span><? } ?></div>
+<? if (p.planImg) { ?>
+<div class="plan"><a href="<?!= p.planUrl ?>" target="_blank" rel="noopener"><img src="<?!= p.planImg ?>" alt="販売図面" loading="lazy" onerror="this.closest('.plan').style.display='none'"></a></div>
+<? } ?>
+<div class="points">
+<p class="strong"><span class="pt-label">強み</span><?!= p.strong ?></p>
+<p class="weak"><span class="pt-label">弱み</span><?!= p.weak ?></p>
+</div>
+<? if (p.buttons.length > 0) { ?>
+<div class="btns"><? for (var b = 0; b < p.buttons.length; b++) { ?><a class="btn <?!= p.buttons[b].cls ?>" href="<?!= p.buttons[b].url ?>" target="_blank" rel="noopener"><?!= p.buttons[b].label ?></a><? } ?></div>
+<? } ?>
+</article>
+<? } ?>
+</div>
+</section>
+<? } ?>
+</main>
+<? } ?>
+<footer>株式会社スピアード</footer>
+<script>
+(function () {
+  var tabs = document.querySelectorAll('.tab-btn');
+  var sections = document.querySelectorAll('section.area');
+  function showArea(idx) {
+    for (var i = 0; i < sections.length; i++) {
+      sections[i].style.display = (i === idx) ? '' : 'none';
+    }
+    for (var j = 0; j < tabs.length; j++) {
+      if (j === idx) { tabs[j].classList.add('tab-active'); }
+      else { tabs[j].classList.remove('tab-active'); }
+    }
+    window.scrollTo(0, 0);
+  }
+  for (var k = 0; k < tabs.length; k++) {
+    (function (btn) {
+      btn.addEventListener('click', function () {
+        showArea(parseInt(btn.getAttribute('data-idx'), 10));
+      });
+    })(tabs[k]);
+  }
+})();
+</script>
+</body>
+</html>
