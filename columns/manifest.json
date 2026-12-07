@@ -1,6 +1,21 @@
 {
  "columns": [
   {
+   "id": "jizen-shinsa-honshinsa",
+   "category": "buy",
+   "tags": [
+    "購入編"
+   ],
+   "tag": "購入編",
+   "title": "住宅ローンの事前審査に通っても本審査で落ちる理由——承認後にやってはいけないことと、5,400万円の例で見る借入余力",
+   "date": "2026.12.07",
+   "hero": "/columns/hero/jizen-shinsa-honshinsa.jpg",
+   "thumb": "/columns/hero/jizen-shinsa-honshinsa-thumb.jpg",
+   "file": "columns/purchase/column_jizen_shinsa_honshinsa.html",
+   "description": "住宅ローンの事前審査は融資の約束ではない。本審査で落ちる5つの理由を整理し、年収800万円の仮定で月3万円の車のローンが借入の上限を約720万円下げる計算、承認から引渡しまでの注意、ローン特約の使い方を解説する。",
+   "seo_title": "住宅ローン事前審査に通っても本審査で落ちる理由と対策"
+  },
+  {
    "id": "baikyaku-chukai-tesuryo",
    "category": "sell",
    "tags": [
