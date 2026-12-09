@@ -396,7 +396,7 @@ function buildHouseData_(ss, spreadsheetId, ranks) {
 
 
     var colMap = (tabs[t].kind === 'house') ? COL_HOUSE : COL;
-    var numCols = colMap.WEAK + 1;
+    var numCols = (tabs[t].kind === 'house') ? 16 : colMap.WEAK + 1;
     var values = sheet.getRange(2, 1, lastRow - 1, numCols).getDisplayValues();
     var richTexts = sheet.getRange(2, 1, lastRow - 1, 1).getRichTextValues();
 
@@ -418,6 +418,12 @@ function buildHouseData_(ss, spreadsheetId, ranks) {
       // シート末尾の検索条件などのメモ行は、ランク欄が A・B・C でないため
       // ここで自然に除外される）
       if (rank === '' || ranks.indexOf(rank) < 0) {
+        continue;
+      }
+
+
+      // 戸建はレインズ番号（P列）がある物件だけ表示する
+      if (tabs[t].kind === 'house' && String(row[15] || '').trim() === '') {
         continue;
       }
 
