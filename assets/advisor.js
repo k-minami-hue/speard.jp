@@ -128,15 +128,10 @@ var TOPICS = [
 { key: 'sell', label: '売却について', words: ['売却', '売', '査定', '媒介', '囲い込み', '相続', '住みながら', '知られず']},
 { key: 'loan', label: '住宅ローン', words: ['ローン', '借入', '金利', '銀行', '審査']},
 { key: 'fee', label: '費用・手数料', words: ['手数料', '費用', 'お金', '相談料', '無料', 'いくら', '価格以外']},
-{ key: 'rent', label: '賃貸', words: ['賃貸', '家賃', '借家', '貸し']},
-{ key: 'tax', label: '税金', words: ['税金', '譲渡所得', '控除', '確定申告', '取得税', '固定資産税', '登録免許税', '贈与税']},
-{ key: 'inherit', label: '相続', words: ['相続', '遺産', '贈与']},
-{ key: 'invest', label: '投資物件', words: ['投資', '利回り', '収益', '賃貸経営']}
+{ key: 'rent', label: '賃貸', words: ['賃貸', '家賃', '借家', '貸し']}
 ];
 function topicOfFaq(f) {
-if (/相続/.test(f.q)) return 'inherit';
 if (/賃貸/.test(f.q)) return 'rent';
-if (/税/.test(f.q)) return 'tax';
 var text = f.q + ' ' + f.a;
 var best = '', score = 0;
 TOPICS.forEach(function (t) {
@@ -364,16 +359,13 @@ addChoices([
 }
 
 function showMenu(withHello) {
-if (withHello) addBot('こんにちは。不動産アドバイザーです。購入・売却・住宅ローン・費用・賃貸・税金・相続・投資物件について、よくあるご質問にお答えします。気になる項目を選ぶか、下の欄にご質問を入力してください。');
+if (withHello) addBot('こんにちは。不動産アドバイザーです。購入・売却・住宅ローン・費用・賃貸について、よくあるご質問にお答えします。気になる項目を選ぶか、下の欄にご質問を入力してください。');
 addChoices([
 { label: '購入について', act: 'topic', arg: 'buy'},
 { label: '売却について', act: 'topic', arg: 'sell'},
 { label: '住宅ローン', act: 'topic', arg: 'loan'},
 { label: '費用・手数料', act: 'topic', arg: 'fee'},
 { label: '賃貸', act: 'topic', arg: 'rent'},
-{ label: '税金', act: 'topic', arg: 'tax'},
-{ label: '相続', act: 'topic', arg: 'inherit'},
-{ label: '投資物件', act: 'topic', arg: 'invest'},
 { label: '計算する', act: 'calcmenu'},
 { label: 'スタッフに質問', act: 'staff', gold: true}
 ]);
@@ -398,7 +390,6 @@ addChoices(list.map(function (f, i) { return { label: f.q, act: 'faq', arg: key 
 addBot('「' + esc(topic.label) + '」については、関連コラムで解説しています。個別のご相談はスタッフがお答えします。');
 }
 addColumns(columnsFor(topic.label, key), '関連コラム');
-if (key === 'tax') addBot(TAX_NOTE);
 addChoices([{ label: 'メニューに戻る', act: 'menu'}, { label: 'スタッフに質問', act: 'staff', gold: true}]);
 }
 
@@ -605,7 +596,7 @@ panel.id = 'sp-advisor-panel';
 panel.setAttribute('role', 'dialog');
 panel.setAttribute('aria-label', '不動産アドバイザー');
 panel.innerHTML =
-'<div class="spa-head"><div class="spa-head-row"><div><p class="spa-title">不動産アドバイザー</p><p class="spa-sub">購入・売却・ローン・税金・相続の疑問にお答えします</p></div>' +
+'<div class="spa-head"><div class="spa-head-row"><div><p class="spa-title">不動産アドバイザー</p><p class="spa-sub">購入・売却・ローンの疑問にお答えします</p></div>' +
 '<button type="button" class="spa-close" aria-label="閉じる">×</button></div></div>' +
 '<div class="spa-body"></div>' +
 '<div class="spa-input-row"><input type="text" placeholder="質問を入力してください" aria-label="質問を入力"><button type="button">送信</button></div>' +
