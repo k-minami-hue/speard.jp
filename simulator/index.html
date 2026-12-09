@@ -586,46 +586,25 @@
 
   function all(){buy();sell();limit();}
 
-  /* ---------- 利用通知（info@speard.jp にメール。1回の訪問でタブごとに1通） ----------
-     入力を変えてから30秒たつか、印刷・相談ボタンを押すか、ページを離れたときに送る。
-     自分の利用を除くには、各端末で一度 https://speard.jp/?speard_optout=1 を開く */
-  var NOTIFY_URL='https://formsubmit.co/ajax/info@speard.jp';
-  var TABNAME={buy:'購入',sell:'売却',limit:'借入可能額'},used={},sent={},acted={},idle=null;
-  function optout(){try{return localStorage.getItem('speard_optout')==='1'||/^(localhost|127\.)/.test(location.hostname);}catch(e){return false;}}
-  function noteUse(t){used[t]=1;clearTimeout(idle);idle=setTimeout(function(){notifyAll('入力後30秒');},30000);}
-  function payload(t,why){
-    var p={_captcha:'false',_template:'table'},D=LAST[t]||{},sub;
-    p['種類']=TABNAME[t]+'の資金計画表';
-    if(t==='buy'){p['物件価格']=man(D.price)+'万円';p['自己資金']=man(D.ownMan)+'万円';p['管理費等（月額）']=yen(D.kanri)+'円';p['返済期間・金利']=D.years+'年・'+rateTxt(D.rate);
-      p['月々のお支払い']=yen(D.mTotal)+'円';p['お借入れ']=man0(D.L)+'万円';p['諸費用']=yen(D.B)+'円';p['仲介手数料の割引率']=D.disc+'%';
-      sub='購入 '+man(D.price)+'万円・月々'+yen(D.mTotal)+'円';}
-    else if(t==='sell'){p['売却価格']=man(D.price)+'万円';p['ローン残高']=man(D.loanMan)+'万円';p['自宅として居住']=D.home?'はい':'いいえ';
-      p['購入時の価格']=D.buyKnown?man(S['s-buy'])+'万円':'未入力';p['所有期間']=D.years+'年';p['お手元に残る金額']=man(D.net/10000)+'万円';p['税金']=yen(D.tax)+'円';
-      sub='売却 '+man(D.price)+'万円・手残り'+man(D.net/10000)+'万円';}
-    else{p['年収']=man0(D.inc)+'万円';p['返済期間']=D.years+'年';p['ほかの借入']=man(D.other)+'万円/月';p['借りられる額の目安']=man0(D.L)+'万円';p['無理なく返せる額']=man0(D.safeL)+'万円';
-      sub='借入可能額 年収'+man0(D.inc)+'万円・上限'+man0(D.L)+'万円';}
-    p['押したボタン']=Object.keys(acted[t]||{}).join('、')||'なし';
-    p['送信のきっかけ']=why;
-    p['端末']=window.matchMedia&&matchMedia('(max-width:880px)').matches?'スマホ':'PC';
-    p['流入経路']=window.spFirstTouch?window.spFirstTouch():'';
-    p['日時']=new Date().toLocaleString('ja-JP');
-    p._subject='【資金計画表】'+sub;
-    return p;
+  /* ---------- 利用計測（GA4のみ。メール通知は停止） ----------
+     入力を変えてから30秒たつか、印刷・相談ボタンを押すか、ページを離れたときに GA4 の simulator_use を送る。
+     trigger は送信のきっかけ。メール通知は行わない。 */
+  var used={},sent={},acted={},idle=null;
+  function noteUse(t){used[t]=1;clearTimeout(idle);idle=setTimeout(function(){fireUse('入力後30秒');},30000);}
+  function fireUse(trigger){
+    Object.keys(used).forEach(function(t){
+      if(sent[t])return;sent[t]=1;
+      if(window.gtag)gtag('event','simulator_use',{tab:t,trigger:trigger});
+    });
   }
-  function notify(t,why,leaving){
-    if(!used[t]||sent[t]||optout())return;sent[t]=1;
-    var p=payload(t,why);
-    try{
-      if(leaving&&navigator.sendBeacon){navigator.sendBeacon(NOTIFY_URL,new Blob([new URLSearchParams(p).toString()],{type:'application/x-www-form-urlencoded'}));}
-      else fetch(NOTIFY_URL,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(p),keepalive:true}).catch(function(){});
-    }catch(e){}
-    if(window.gtag)gtag('event','simulator_use',{tab:t});
+  function fireOne(t,trigger){
+    if(sent[t])return;sent[t]=1;used[t]=1;
+    if(window.gtag)gtag('event','simulator_use',{tab:t,trigger:trigger});
   }
-  function notifyAll(why,leaving){clearTimeout(idle);Object.keys(used).forEach(function(t){notify(t,why,leaving);});}
   $('sim').addEventListener('click',function(e){var a=e.target.closest('[data-act]');if(!a)return;
-    var t=a.closest('.sim-panel')?a.closest('.sim-panel').id.slice(2):'buy';(acted[t]=acted[t]||{})[a.dataset.act]=1;used[t]=1;notify(t,a.dataset.act+'ボタン');});
-  window.addEventListener('pagehide',function(){notifyAll('ページを離れた',true);});
-  document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')notifyAll('ページを離れた',true);});
+    var t=a.closest('.sim-panel')?a.closest('.sim-panel').id.slice(2):'buy';(acted[t]=acted[t]||{})[a.dataset.act]=1;used[t]=1;fireOne(t,a.dataset.act+'ボタン');});
+  window.addEventListener('pagehide',function(){fireUse('ページを離れた');});
+  document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')fireUse('ページを離れた');});
 
   /* 入力のリセット */
   document.querySelectorAll('.qcard').forEach(function(c){var b=document.createElement('button');b.type='button';b.className='q-reset';b.textContent='入力を最初の状態に戻す';

@@ -185,3 +185,11 @@ window.spSend = function (p) {
     post('https://api.web3forms.com/submit', w, function (d) { return d.success === true || d.success === 'true'; });
   });
 };
+
+/* ---- HPチャット「不動産アドバイザー」の読み込み ---- */
+(function () {
+  var s = document.createElement('script');
+  s.src = '/assets/advisor.js?v=20261209';
+  s.defer = true;
+  (document.head || document.documentElement).appendChild(s);
+})();
