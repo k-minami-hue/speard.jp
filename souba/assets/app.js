@@ -220,7 +220,7 @@
     if (!canvas || !data || document.body.classList.contains("p-compare")) return;
     whenNear(canvas, () => {
       if (data.plot) whenChart(() => plotChart(canvas, data));
-      else whenChart(() => lineChart(canvas, data.labels, data.series, ["#e8590c", "#1c7ed6", "#2f9e44"]));
+      else whenChart(() => lineChart(canvas, data.labels, data.series, ["#122954", "#b08c35", "#7d94bd"]));
     });
   };
 
@@ -519,7 +519,7 @@
       history.replaceState(null, "", ids ? `?ids=${ids}` : location.pathname);
       whenChart(() => {
         if (chart) chart.destroy();
-        chart = lineChart($("#chart"), A.labels, picked.map((b) => ({ label: b.name, data: b.chart })), ["#e8590c", "#1c7ed6", "#2f9e44"]);
+        chart = lineChart($("#chart"), A.labels, picked.map((b) => ({ label: b.name, data: b.chart })), ["#122954", "#b08c35", "#7d94bd"]);
       });
     };
     sels.forEach((s) => s.addEventListener("change", () => { render(); track("compare_change", {}); }));
