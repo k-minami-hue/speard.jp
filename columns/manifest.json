@@ -1,6 +1,21 @@
 {
  "columns": [
   {
+   "id": "sonshitsu-tsusan",
+   "category": "sell",
+   "tags": [
+    "売却編"
+   ],
+   "tag": "売却編",
+   "title": "マンションを損して売ったときの税金——譲渡損失の損益通算と繰越控除が使える条件を、残債5,400万円の例で",
+   "date": "2026.12.09",
+   "hero": "/columns/hero/sonshitsu-tsusan.jpg",
+   "thumb": "/columns/hero/sonshitsu-tsusan-thumb.jpg",
+   "file": "columns/sale/column_sonshitsu_tsusan.html",
+   "description": "マンションを買った値段より安く売って損が出たとき、損を給与所得と通算できる特例の条件を整理。買換えと特定の居住用財産の違い、残債5,400万円・損780万円の例で減る税金の目安、使えなくなる落とし穴と申告の順番を解説する。",
+   "seo_title": "マンション売却で損が出たときの譲渡損失の特例と条件"
+  },
+  {
    "id": "jizen-shinsa-honshinsa",
    "category": "buy",
    "tags": [
