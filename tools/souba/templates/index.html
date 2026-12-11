@@ -56,6 +56,14 @@
     <p class="ask-foot">お電話：<a href="tel:{{ site.tel|replace('-', '') }}" data-ev="tel_click">{{ site.tel }}</a>（9:30〜18:00・火水定休）　<a href="{{ site.line_url }}" target="_blank" rel="noopener" data-ev="line_click">LINEで相談する</a>　相談・査定は無料です。</p>
   </div></div>
 
+{% if listings %}<section class="sec" aria-labelledby="own-ttl">
+  <div class="wrap">
+    <div class="sec-head"><div><h2 id="own-ttl">スピアードが取り扱っている住戸</h2><p>武蔵小杉エリアの自社取扱物件</p></div></div>
+    <ul class="lst-list">{% for x in listings %}{{ listing_card(site, x) }}{% endfor %}</ul>
+    <p class="note" style="margin-top:12px">売出価格は売主の希望価格で、実際に成立した価格とは異なります。取引態様・情報更新日・次回更新予定日は各住戸に表示しています。</p>
+  </div>
+</section>{% endif %}
+
 <section class="sec" id="list" aria-labelledby="list-ttl">
   <div class="wrap">
     <div class="sec-head">

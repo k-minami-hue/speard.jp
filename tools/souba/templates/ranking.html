@@ -18,6 +18,13 @@
   </section>
   <section>
     <div class="ranks">
+      <div class="rank"><h3>坪単価の上昇率<span>直近2年とその前2年（{{ growth_period }}）の中央値の比較。過去の集計で、将来の価格を示すものではありません</span></h3><ol>{% for b in rank_growth %}<li><a href="{{ b.url }}"><span class="rn">{{ b['マンション名'] }}</span><span class="rv">{{ '%+.1f' % b.growth.pct }}%</span></a></li>{% endfor %}</ol></div>
+      <div class="rank"><h3>取引件数<span>{{ period }}の取引件数</span></h3><ol>{% for b in rank_volume %}<li><a href="{{ b.url }}"><span class="rn">{{ b['マンション名'] }}</span><span class="rv">{{ b.stats.n }}件</span></a></li>{% endfor %}</ol></div>
+    </div>
+    <p class="note">上昇率は、直近2年とその前2年の坪単価の中央値を比べた過去の集計です。件数が少ない棟は含めていません。将来の値上がりを示すものではありません。</p>
+  </section>
+  <section>
+    <div class="ranks">
       <div class="rank"><h3>駅に近い<span>徒歩分数、同じなら坪単価順</span></h3><ol>{% for b in rank_walk %}<li><a href="{{ b.url }}"><span class="rn">{{ b['マンション名'] }}</span><span class="rv">徒歩{{ b['徒歩分'] }}分</span></a></li>{% endfor %}</ol></div>
       <div class="rank"><h3>築年が新しい<span>竣工年</span></h3><ol>{% for b in rank_new %}<li><a href="{{ b.url }}"><span class="rn">{{ b['マンション名'] }}</span><span class="rv">{{ b.year }}年</span></a></li>{% endfor %}</ol></div>
     </div>

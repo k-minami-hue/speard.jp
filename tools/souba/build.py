@@ -365,6 +365,14 @@ def build(out_dir, origin, base):
         mine = [t for t in trades if b["key"] and t["key"] == b["key"]]
         recent = [t for t in mine if t["qi"] >= recent_from]
         b["stats"] = summarize(recent)
+        # 上昇率：直近2年とその前2年の坪単価中央値の比較（どちらも件数が少ない棟は出さない）
+        prior = [t for t in mine if recent_from - RECENT_QUARTERS <= t["qi"] < recent_from]
+        b["growth"] = None
+        if b["stats"] and len(recent) >= MIN_N and len(prior) >= MIN_N:
+            pm = statistics.median([t["tsubo"] for t in prior])
+            if pm > 0:
+                b["growth"] = {"pct": (b["stats"]["tsubo"] / pm - 1) * 100, "now": b["stats"]["tsubo"], "prior": pm,
+                               "n_now": len(recent), "n_prior": len(prior)}
         b["closed"] = pstats([t for t in recent if t["種別"] == "成約価格"])
         b["traded"] = pstats([t for t in recent if t["種別"] == "取引価格"])
         b["plot"] = {"成約価格": [], "取引価格": []}
@@ -542,6 +550,27 @@ def build(out_dir, origin, base):
     nodata = [b for b in buildings if not b["stats"]]
     for i, b in enumerate(ranked, start=1):
         b["rank"] = i
+    # エリア内順位（取引件数）と、上昇率・取引件数のランキング
+    by_n = sorted(ranked, key=lambda b: -b["stats"]["n"])
+    for i, b in enumerate(by_n, start=1):
+        b["rank_n"] = i
+    rank_growth = sorted([b for b in buildings if b.get("growth")], key=lambda b: -b["growth"]["pct"])
+    rank_volume = by_n
+    # 売出有無・件数（data/onsale.csv）。週1回の目視確認で記録し、確認日が古い行は表示しない
+    onsale_by = {}
+    for r in read_csv("onsale.csv"):
+        onsale_by[r.get("building_id", "").strip()] = r
+    for b in buildings:
+        b["onsale"] = None
+        r = onsale_by.get(b["id"])
+        if r and r.get("状態", "").strip() in ("あり", "なし") and r.get("確認日", "").strip():
+            try:
+                checked = dt.date.fromisoformat(r["確認日"].strip())
+            except ValueError:
+                checked = None
+            if checked and (dt.date.today() - checked).days <= 21:
+                b["onsale"] = {"state": r["状態"].strip(), "count": r.get("件数", "").strip(),
+                               "checked": f"{checked.year}年{checked.month}月{checked.day}日"}
 
     # 武蔵小杉のタワーマンション全体（地上20階以上の掲載棟。同じ取引を二重に数えない）
     tower_keys = {b["key"] for b in buildings if b["tower"] and b["key"]}
@@ -783,7 +812,8 @@ def build(out_dir, origin, base):
                jsonld(crumbs(("マンションを探す", SITE["base"] + "search/"), (g["title"], g["url"])), items, faq_ld(gfaq) if gfaq else None),
                g=g, faq=gfaq, others=[o for o in groups if o["kind"] == g["kind"] and o is not g])
     render("ranking.html", "ranking/", "ranking", jsonld(website, crumbs(("ランキング", SITE["base"] + "ranking/"))),
-           rank_walk=rank_walk, rank_new=rank_new)
+           rank_walk=rank_walk, rank_new=rank_new, rank_growth=rank_growth, rank_volume=rank_volume,
+           growth_period=f"{q_months(recent_from - RECENT_QUARTERS)}〜{q_months(recent_from - 1, end=True)}")
     render("compare.html", "compare/", "compare", jsonld(website, crumbs(("マンションを比べる", SITE["base"] + "compare/"))))
     render("tools.html", "tetori/", "tools", jsonld(website, crumbs(("売却の手取り計算", SITE["base"] + "tetori/"))))
     render("loan.html", "loan/", "loan", jsonld(website, crumbs(("住宅ローン返済シミュレーション", SITE["base"] + "loan/"))))

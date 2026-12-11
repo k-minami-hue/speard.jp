@@ -1097,6 +1097,13 @@
 .cic-main{ background:var(--gold); color:#fff !important; }
 .cic-sub-btn{ background:var(--navy); color:#fff !important; }
 .cic-line{ background:#06C755; color:#fff !important; }
+.col-pr{ border:1px solid #e3e6ec; background:#fff; padding:22px 24px; margin:36px 0; border-radius:4px; }
+.col-pr .pr-tag{ display:inline-block; font-size:.72rem; font-weight:700; border:1px solid #333; padding:0 6px; line-height:1.6; margin:0 0 8px !important; }
+.col-pr h2{ font-family:'Noto Serif JP',serif; font-size:1.08rem; font-weight:700; color:var(--navy-dark); margin:0 0 8px !important; border:0; padding:0; }
+.col-pr .pr-sub{ font-size:.88rem; color:#555; margin:0 0 14px !important; line-height:1.8; }
+.col-pr .pr-items{ display:flex; flex-wrap:wrap; gap:10px; }
+.col-pr .pr-items a{ display:inline-flex; align-items:center; padding:12px 22px; border:1px solid var(--navy); border-radius:3px; font-weight:700; font-size:.9rem; color:var(--navy) !important; text-decoration:none !important; }
+.col-pr .pr-note{ font-size:.75rem; color:#8a919c; margin:14px 0 0 !important; line-height:1.7; }
 @media (max-width:640px){ .cic-btns a{ flex:1 1 100%; } }
 .area-page h2{ font-family:'Noto Serif JP',serif; color:var(--navy-dark); font-size:1.25rem; margin:40px 0 14px; padding-bottom:8px; border-bottom:1px solid var(--beige); }
 .area-page p{ line-height:1.95; margin-bottom:14px; }

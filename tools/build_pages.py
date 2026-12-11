@@ -359,6 +359,13 @@ def build_base_css():
 .cic-main{ background:var(--gold); color:#fff !important; }
 .cic-sub-btn{ background:var(--navy); color:#fff !important; }
 .cic-line{ background:#06C755; color:#fff !important; }
+.col-pr{ border:1px solid #e3e6ec; background:#fff; padding:22px 24px; margin:36px 0; border-radius:4px; }
+.col-pr .pr-tag{ display:inline-block; font-size:.72rem; font-weight:700; border:1px solid #333; padding:0 6px; line-height:1.6; margin:0 0 8px !important; }
+.col-pr h2{ font-family:'Noto Serif JP',serif; font-size:1.08rem; font-weight:700; color:var(--navy-dark); margin:0 0 8px !important; border:0; padding:0; }
+.col-pr .pr-sub{ font-size:.88rem; color:#555; margin:0 0 14px !important; line-height:1.8; }
+.col-pr .pr-items{ display:flex; flex-wrap:wrap; gap:10px; }
+.col-pr .pr-items a{ display:inline-flex; align-items:center; padding:12px 22px; border:1px solid var(--navy); border-radius:3px; font-weight:700; font-size:.9rem; color:var(--navy) !important; text-decoration:none !important; }
+.col-pr .pr-note{ font-size:.75rem; color:#8a919c; margin:14px 0 0 !important; line-height:1.7; }
 @media (max-width:640px){ .cic-btns a{ flex:1 1 100%; } }
 .area-page h2{ font-family:'Noto Serif JP',serif; color:var(--navy-dark); font-size:1.25rem; margin:40px 0 14px; padding-bottom:8px; border-bottom:1px solid var(--beige); }
 .area-page p{ line-height:1.95; margin-bottom:14px; }
@@ -436,6 +443,42 @@ def contact_url(kind, src=''):
 
 def col_kind(c):
     return 'sell' if c.get('category') in ('sell', 'sale') else 'buy'
+
+# コラム末尾の「関連サービス」PR枠。Amazon商品リンクのみ表示し、ASP提携が必要な案件は
+# 提携が済むまで非表示（HTMLコメントとして型だけ置く）。不動産一括査定サイトの広告は載せない。
+import urllib.parse as _up
+def _amz(keyword):
+    return 'https://www.amazon.co.jp/s?k=' + _up.quote(keyword) + '&tag=nanowaki-22'
+COLUMN_PR = {
+    'kasai-hoken': {'sub': '火災保険とあわせて、住まいの防火用品も確認しておくと安心です。',
+                    'items': [('住宅用火災警報器を見る', _amz('住宅用火災警報器')), ('家庭用消火器を見る', _amz('家庭用 消火器'))],
+                    'a8': '火災保険の一括見積もり（ASP提携待ち）'},
+    'purchase-flow': {'sub': '購入の手続きと並行して、引越しの荷造り用品を用意しておくと引渡し後の動きが楽になります。',
+                      'items': [('引越し用段ボール・梱包材を見る', _amz('引越し 段ボール セット 梱包材')), ('養生テープ・傷防止用品を見る', _amz('養生テープ 家具 傷防止'))],
+                      'a8': '引越しの一括見積もり（ASP提携待ち）'},
+    'uri-mae-reform': {'sub': '売却前の手入れは、業者に頼む前に自分でできる範囲から。補修用品の例です。',
+                       'items': [('壁紙の補修用品を見る', _amz('壁紙 補修 キット')), ('水まわりの掃除用品を見る', _amz('水回り 掃除 洗剤 セット'))],
+                       'a8': 'ハウスクリーニング・リフォーム見積もり（ASP提携待ち）'},
+    'naiken-points': {'sub': '内見のときに持っていくと、広さや日当たりを確認しやすい道具です。',
+                      'items': [('レーザー距離計を見る', _amz('レーザー距離計')), ('入居準備の日用品を見る', _amz('新生活 日用品 セット'))],
+                      'a8': ''},
+    'bank-erabikata': {'sub': '', 'items': [], 'a8': '住宅ローン比較・借り換え診断（ASP提携待ち）'},
+    'hendo-kotei': {'sub': '', 'items': [], 'a8': '住宅ローン比較・借り換え診断（ASP提携待ち）'},
+    'kariire-jogen': {'sub': '', 'items': [], 'a8': '住宅ローン比較・借り換え診断（ASP提携待ち）'},
+}
+
+def related_pr(c):
+    d = COLUMN_PR.get(c['id'])
+    if not d:
+        return ''
+    hidden = f"<!-- 関連サービスPR枠（非表示）：{d['a8']} -->" if d.get('a8') else ''
+    if not d['items']:
+        return hidden
+    items = ''.join(f'<a href="{esc(u)}" target="_blank" rel="sponsored noopener" data-ev="ad_click" data-ad="amazon-{c["id"]}">{esc(t)}</a>' for t, u in d['items'])
+    return (hidden + '<aside class="col-pr" aria-label="関連サービス（広告）"><p class="pr-tag">PR</p>'
+            '<h2>関連サービス</h2>'
+            f'<p class="pr-sub">{esc(d["sub"])}</p><div class="pr-items">{items}</div>'
+            '<p class="pr-note">この枠には広告（PR）を含みます。Amazonのアソシエイトとして、株式会社スピアードは適格販売により収入を得ています。広告の掲載は、記載内容や当社の査定・ご提案に影響しません。</p></aside>')
 
 def inline_cta(c, pos):
     k = col_kind(c)
@@ -616,6 +659,7 @@ def build_columns():
       <a class="cs-line-share" href="https://social-plugins.line.me/lineit/share?url={share}" target="_blank" rel="noopener">LINEで送る</a>
     </div>
     <div id="col-author">{AUTHOR_BOX}</div>
+    {related_pr(c)}
     {('<section class="column-related"><h2>関連するコラム</h2><div class="col-grid">' + ''.join(col_card(x) for x in related) + '</div></section>') if related else ''}
   </div>
   <aside class="column-side">

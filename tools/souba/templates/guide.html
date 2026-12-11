@@ -83,7 +83,7 @@
   全体のリフォームは費用を価格に上乗せできないことが多い一方、クリーニングは費用が小さく、写真と内見の印象を整えられます。<br>
   住みながら売る場合は、売り出しの写真を撮る前に済ませるのが効果的です。</p>
   {% if ad.cleaning %}{{ ad_cards([ad.cleaning]) }}{% endif %}
-  {% if ad.amazon %}{{ ad_cards([ad.amazon]) }}{% endif %}
+  {% if ads_here %}{{ ad_cards(ads_here) }}{% endif %}
 </section>
 
 <section class="cta">
