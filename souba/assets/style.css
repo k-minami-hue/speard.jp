@@ -1363,6 +1363,11 @@ table.qt thead th { white-space: normal; line-height: 1.4; vertical-align: botto
 .atlas .map-col .gmap { flex: 1; min-height: 0; height: auto; }
 @media (max-width: 980px) { .atlas .map-col { order: 1; } .atlas .map-col .gmap { height: 62vh; min-height: 380px; flex: none; } }
 
+.pbar-rank { margin: 6px 0 0; font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.lst-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; }
+.lst { border: 1px solid var(--rule); background: #fff; }
+.lst .actions { padding: 12px 18px 16px; display: flex; gap: 10px; flex-wrap: wrap; }
+.onsale-note { margin: 14px 0; padding: 10px 14px; background: var(--wash); border-left: 3px solid var(--gold); font-size: 14px; }
 /* ===== 2026-12-10 デザイン統一：本体サイト（紺×ゴールド×明朝）に寄せる ===== */
 :root {
   --cta: #b08c35; --cta-2: #96762a;
