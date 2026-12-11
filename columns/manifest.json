@@ -1,6 +1,28 @@
 {
  "columns": [
   {
+   "id": "kosugi-souba-suii",
+   "category": "sell",
+   "tags": [
+    "売却編"
+   ],
+   "tag": "売却編",
+   "title": "武蔵小杉のタワマン相場は上がり続けているか——坪単価の推移の読み方と、四半期のぶれに惑わされない3つの見方",
+   "date": "2026.12.11",
+   "hero": "/columns/hero/kosugi-souba-suii.jpg",
+   "thumb": "/columns/hero/kosugi-souba-suii-thumb.jpg",
+   "file": "columns/sale/column_kosugi_souba_suii.html",
+   "description": "武蔵小杉のタワーの坪単価は2021年2Qの334万円から2026年2Qの573万円へ。前年同期比は＋24.7％から＋4.0％に鈍化した。件数と系列の違いによるぶれの読み方と、買った時期別の手残りを70㎡の例で解説する。",
+   "seo_title": "武蔵小杉のタワマン相場の推移｜坪単価の読み方と売り時",
+   "hero_credit": {
+    "author": "Asanagi",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+    "source": "https://commons.wikimedia.org/wiki/File%3AMusashi-kosugi_2023-12-10.jpg",
+    "caption": "多摩川の河川敷から見た武蔵小杉のタワーマンション群"
+   }
+  },
+  {
    "id": "sonshitsu-tsusan",
    "category": "sell",
    "tags": [
