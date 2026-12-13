@@ -1,6 +1,21 @@
 {
  "columns": [
   {
+   "id": "hikokai-baikyaku",
+   "category": "sell",
+   "tags": [
+    "売却編"
+   ],
+   "tag": "売却編",
+   "title": "近所に知られずにマンションを売る方法——非公開売却の3つの形と、価格・囲い込みの注意点",
+   "date": "2026.12.13",
+   "hero": "/columns/hero/hikokai-baikyaku.jpg",
+   "thumb": "/columns/hero/hikokai-baikyaku-thumb.jpg",
+   "file": "columns/sale/column_hikokai_baikyaku.html",
+   "description": "近所や同じマンションの住人に知られずに売るなら、レインズに載せて広告を出さない形が基本です。買取や顧客紹介との違い、価格と期間への影響、囲い込みを見抜く登録証明書と売主専用画面の使い方まで整理しました。",
+   "seo_title": "近所に知られずにマンションを売る｜非公開売却"
+  },
+  {
    "id": "ninchisho-jikka-baikyaku",
    "category": "sell",
    "tags": [
