@@ -1,6 +1,21 @@
 {
  "columns": [
   {
+   "id": "rikon-baikyaku",
+   "category": "sell",
+   "tags": [
+    "売却編"
+   ],
+   "tag": "売却編",
+   "title": "離婚でマンションを売るときの進め方——財産分与・ペアローン・オーバーローンの判断と手残りの計算",
+   "date": "2026.12.13",
+   "hero": "/columns/hero/rikon-baikyaku.jpg",
+   "thumb": "/columns/hero/rikon-baikyaku-thumb.jpg",
+   "file": "columns/sale/column_rikon_baikyaku.html",
+   "description": "離婚でマンションを売るか住み続けるかは、ローンの名義と売却価格と残債の差で決まります。財産分与の計算、ペアローンの扱い、オーバーローンの売り方、3,000万円控除と分与時の税金まで、具体的な数字で整理しました。",
+   "seo_title": "離婚でマンションを売る｜財産分与とペアローンの整理"
+  },
+  {
    "id": "kosugi-souba-suii",
    "category": "sell",
    "tags": [
