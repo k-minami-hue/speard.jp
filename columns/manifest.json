@@ -1,6 +1,21 @@
 {
  "columns": [
   {
+   "id": "ninchisho-jikka-baikyaku",
+   "category": "sell",
+   "tags": [
+    "売却編"
+   ],
+   "tag": "売却編",
+   "title": "親が認知症になる前に——実家マンションの売却と、成年後見・家族信託の違い",
+   "date": "2026.12.13",
+   "hero": "/columns/hero/ninchisho-jikka-baikyaku.jpg",
+   "thumb": "/columns/hero/ninchisho-jikka-baikyaku-thumb.jpg",
+   "file": "columns/sale/column_ninchisho_jikka_baikyaku.html",
+   "description": "親の判断能力がなくなると、子が代わりに実家のマンションを売ることはできません。成年後見で売るときの家庭裁判所の許可と報酬、元気なうちにできる家族信託、2026年成立の改正法の要点まで、売却の実務から整理しました。",
+   "seo_title": "親の認知症と実家売却｜成年後見と家族信託の違い"
+  },
+  {
    "id": "tenkin-uru-kasu",
    "category": "sell",
    "tags": [
