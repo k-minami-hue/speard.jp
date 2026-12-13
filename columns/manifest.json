@@ -1,6 +1,21 @@
 {
  "columns": [
   {
+   "id": "tenkin-uru-kasu",
+   "category": "sell",
+   "tags": [
+    "売却編"
+   ],
+   "tag": "売却編",
+   "title": "転勤・海外赴任のマンションは売るか貸すか——3,000万円控除の期限と家賃の手残りで決める",
+   "date": "2026.12.13",
+   "hero": "/columns/hero/tenkin-uru-kasu.jpg",
+   "thumb": "/columns/hero/tenkin-uru-kasu-thumb.jpg",
+   "file": "columns/sale/column_tenkin_uru_kasu.html",
+   "description": "転勤や海外赴任でマンションを売るか貸すかは、戻る時期の確実さと、3,000万円控除の期限で決まります。住宅ローンの届出、住宅ローン控除の再適用、家賃の手残りの計算、定期借家の使い方まで、数字で整理しました。",
+   "seo_title": "転勤のマンションは売るか貸すか｜判断の基準"
+  },
+  {
    "id": "rikon-baikyaku",
    "category": "sell",
    "tags": [
