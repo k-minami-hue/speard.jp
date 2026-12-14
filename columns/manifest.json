@@ -1,6 +1,21 @@
 {
  "columns": [
   {
+   "id": "kanri-gijiroku",
+   "category": "buy",
+   "tags": [
+    "購入編"
+   ],
+   "tag": "購入編",
+   "title": "中古マンションの総会議事録の読み方——否決された議案から見る5つの兆候と、積立不足を一時金に換算する計算",
+   "date": "2026.12.14",
+   "hero": "/columns/hero/kanri-gijiroku.jpg",
+   "thumb": "/columns/hero/kanri-gijiroku-thumb.jpg",
+   "file": "columns/purchase/column_kanri_gijiroku.html",
+   "description": "中古マンションの管理状態は、総会議事録の否決・継続審議・先送りの議案に表れます。直近3期分で見る5つの兆候と、積立不足1億2,480万円が1戸124.8万円の一時金になる計算、確認の手順を整理しました。",
+   "seo_title": "マンション総会議事録の読み方｜購入前に見る5つの兆候"
+  },
+  {
    "id": "hikokai-baikyaku",
    "category": "sell",
    "tags": [
