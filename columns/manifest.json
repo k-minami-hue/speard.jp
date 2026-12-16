@@ -1,6 +1,21 @@
 {
  "columns": [
   {
+   "id": "kanri-kiyaku",
+   "category": "buy",
+   "tags": [
+    "購入編"
+   ],
+   "tag": "購入編",
+   "title": "マンションの管理規約と使用細則の読み方——買ってから困らないために、申込み前に見る5項目と、読み落としの追加負担の計算",
+   "date": "2026.12.16",
+   "hero": "/columns/hero/kanri-kiyaku.jpg",
+   "thumb": "/columns/hero/kanri-kiyaku-thumb.jpg",
+   "file": "columns/purchase/column_kanri_kiyaku.html",
+   "description": "マンションの管理規約と使用細則は、買ってから何ができるかを決めます。用途、貸し出し、リフォーム、ペット、駐車場の5項目の見方と、読み落としが約127万円の追加負担になる計算を整理しました。",
+   "seo_title": "マンション管理規約の読み方｜購入前に見る5項目"
+  },
+  {
    "id": "kanri-gijiroku",
    "category": "buy",
    "tags": [
