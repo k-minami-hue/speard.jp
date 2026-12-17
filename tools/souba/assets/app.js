@@ -162,6 +162,8 @@
   /* ---------- グラフ ---------- */
   /* 外部ライブラリは、使う場所が画面に近づいてから読み込む（最初の表示を軽くするため） */
   const CDN = "https://cdnjs.cloudflare.com/ajax/libs/";
+  /* Chart.js は自前の assets/vendor/ から配信する（外部CDNへの接続を減らし、表示を速く・止まりにくくする） */
+  const SELF = ((document.currentScript && document.currentScript.src) || (document.querySelector('script[src*="assets/app.js"]') || {}).src || "").replace(/app\.js.*$/, "");
   const loaded = {};
   const loadJs = (src) => loaded[src] || (loaded[src] = new Promise((res, rej) => { const sc = document.createElement("script"); sc.src = src; sc.async = true; sc.onload = res; sc.onerror = rej; document.head.appendChild(sc); }));
   const loadCss = (href) => { if (loaded[href]) return; loaded[href] = true; const l = document.createElement("link"); l.rel = "stylesheet"; l.href = href; document.head.appendChild(l); };
@@ -171,7 +173,7 @@
     const io = new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) { io.disconnect(); fn(); } }, { rootMargin: "600px 0px" });
     io.observe(el);
   };
-  const whenChart = (fn) => { if (window.Chart) fn(); else loadJs(CDN + "Chart.js/4.4.1/chart.umd.min.js").then(fn).catch(() => {}); };
+  const whenChart = (fn) => { if (window.Chart) fn(); else loadJs(SELF ? SELF + "vendor/chart.umd.min.js" : CDN + "Chart.js/4.4.1/chart.umd.min.js").then(fn).catch(() => {}); };
   const lineChart = (canvas, labels, series, colors) => {
     const muted = "#6b7484", rule = css("--rule");
     return new window.Chart(canvas, {
