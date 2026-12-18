@@ -193,3 +193,29 @@ window.spSend = function (p) {
   s.defer = true;
   (document.head || document.documentElement).appendChild(s);
 })();
+
+/* 電話番号必須（2026-12-18）: 問い合わせ・資料請求・査定フォーム */
+(function () {
+  function apply() {
+    document.querySelectorAll('input[type="tel"]').forEach(function (el) {
+      el.required = true;
+      el.setAttribute('aria-required', 'true');
+      var lab = el.id ? document.querySelector('label[for="' + el.id + '"]') : el.closest('label');
+      if (lab) lab.innerHTML = lab.innerHTML.replace('任意', '必須');
+      var wrap = el.closest('.rv-field, .st-row, div');
+      if (wrap) {
+        var span = wrap.querySelector('span');
+        if (span && span.textContent.indexOf('電話番号') > -1 && span.textContent.indexOf('必須') < 0) span.textContent += '（必須）';
+      }
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', apply); else apply();
+  document.addEventListener('submit', function (e) {
+    var tel = e.target.querySelector && e.target.querySelector('input[type="tel"]');
+    if (tel && !tel.value.trim()) {
+      e.preventDefault(); e.stopImmediatePropagation();
+      tel.focus();
+      if (tel.reportValidity) tel.reportValidity(); else alert('電話番号を入力してください。');
+    }
+  }, true);
+})();
