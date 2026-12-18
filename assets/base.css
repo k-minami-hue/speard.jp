@@ -27,6 +27,9 @@
     .btn-nav:hover { background:var(--gold-hover)!important; }
     .btn-nav-line { background:#06C755!important; color:white!important; padding:9px 18px; border-radius:2px; font-size:.8rem!important; transition:filter .2s!important; display:inline-flex; align-items:center; }
     .btn-nav-line:hover { filter:brightness(1.08); }
+    .btn-nav-mail { color:white!important; font-size:.82rem!important; letter-spacing:.03em; white-space:nowrap; }
+    .btn-nav-mail:hover { color:var(--gold)!important; }
+    @media (max-width:1600px) and (min-width:1341px) { .btn-nav-mail{display:none!important;} }
 
     /* ===== HERO ===== */
     #home { height:100vh; min-height:700px; background:linear-gradient(160deg,var(--navy-dark) 0%,var(--navy) 55%,var(--navy-mid) 100%); position:relative; display:flex; align-items:center; justify-content:center; overflow:hidden; }
