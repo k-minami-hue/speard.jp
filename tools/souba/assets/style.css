@@ -1403,3 +1403,11 @@ tbody tr:nth-child(even) { background: #faf8f2; }
 .dcard { border: 1px solid var(--rule); border-radius: 10px; box-shadow: 0 2px 14px rgba(9,24,52,.06); }
 .br-bar { background: #e9e3d3; }
 @media (max-width: 600px) { .sec, .sec-wash { padding-block: 52px; } }
+
+/* 2026-12 見やすさ改善：濃紺の帯の上の順位表示が読めなかったのを修正、相談ボックスを相場価格の直後へ */
+.pbar-rank { color: rgba(255,255,255,.82); }
+.pbar-rank::before { content: ""; display: inline-block; width: 6px; height: 6px; margin-right: 8px; border-radius: 50%; background: var(--gold, #b08c35); vertical-align: middle; }
+.sec-ask { padding-block: 0 56px; }
+.sec-ask .ask { margin-top: 0; }
+/* 表の見出し：薄い地に白文字で読めなかったのを修正 */
+table.kt-band thead th { color: var(--ink); font-weight: 700; }

@@ -637,7 +637,7 @@ def build_columns():
         article_ld = {'@context': 'https://schema.org', '@type': 'Article', 'headline': c['title'][:110],
                       'description': desc, 'image': [hero_abs], 'datePublished': iso(c['date']),
                       'dateModified': iso(c.get('modified') or c['date']), 'mainEntityOfPage': SITE + url,
-                      'author': {'@type': 'Person', 'name': '南 和希', 'jobTitle': '代表取締役／宅地建物取引士',
+                      'author': {'@type': 'Person', '@id': SITE + '/profile/#person', 'name': '南 和希', 'jobTitle': '代表取締役／宅地建物取引士',
                                  'worksFor': {'@id': ORG_ID}, 'url': SITE + '/profile/'},
                       'publisher': {'@type': 'Organization', '@id': ORG_ID, 'name': '株式会社スピアード',
                                     'logo': {'@type': 'ImageObject', 'url': SITE + '/logo.png'}}}
@@ -1401,6 +1401,38 @@ def build_tool_pages():
 # ------------------------------------------------------------------
 # 5. sitemap
 # ------------------------------------------------------------------
+def build_llms(cols, res=()):
+    """AI検索（AIO/LLMO）向け。llms.txt の手書き部分の後ろにコラム・成約実績の一覧を自動で付け、
+    llms-full.txt にコラム本文のテキストを書き出す。手書き部分は「## コラム一覧（自動生成）」より上。"""
+    mark = '## コラム一覧（自動生成）'
+    head = read('llms.txt').split(mark)[0].rstrip() + '\n\n' if os.path.exists(P('llms.txt')) else ''
+    def plain(h):
+        h = re.sub(r'<(script|style)[^>]*>.*?</\1>', '', h, flags=re.S)
+        h = re.sub(r'</(p|h[1-6]|li|tr|div|dt|dd)>', '\n', h)
+        h = re.sub(r'<[^>]+>', '', h)
+        h = html.unescape(h)
+        return re.sub(r'\n\s*\n+', '\n', h).strip()
+    lines = [mark, '']
+    for c in cols:
+        d = (c.get('description') or text_excerpt(c.get('body') or '')).replace('\n', ' ')
+        lines.append(f'- [{c["title"]}]({SITE}/columns/{c["id"]}/): {d}')
+    if res:
+        lines += ['', '## 成約実績のあるマンション（自動生成）', '']
+        names = []
+        for r in res:
+            n = r.get('name') or r.get('title')
+            if n and n not in names:
+                names.append(n)
+        lines.append('、'.join(names))
+    lines += ['', f'本文の全文テキスト：{SITE}/llms-full.txt', '']
+    write('llms.txt', head + '\n'.join(lines))
+    full = [f'# 株式会社スピアード コラム全文（{TODAY} 時点）', '',
+            '執筆・監修：南 和希（株式会社スピアード 代表取締役、宅地建物取引士、2級FP技能士）', '']
+    for c in cols:
+        full += ['---', '', f'## {c["title"]}', '', f'URL：{SITE}/columns/{c["id"]}/',
+                 f'公開：{c["date"]}　更新：{c.get("modified") or c["date"]}', '', plain(c.get('body') or ''), '']
+    write('llms-full.txt', '\n'.join(full))
+
 def build_sitemap(cols, props, extra=()):
     def lm(p):
         return datetime.date.fromtimestamp(os.path.getmtime(P(p))).isoformat() if os.path.exists(P(p)) else TODAY
@@ -1425,6 +1457,7 @@ if __name__ == '__main__':
     nq, nv = build_faq_voices()
     extra = ['/faq/', '/voices/'] + build_result_pages(res) + build_areas(cols) + build_column_hubs(cols) + build_tool_pages()
     n = build_sitemap(cols, props, extra)
+    build_llms(cols, res)
     # 手書きページ（トップ・購入・売却・コンサル・404）にも画像最適化をかける（何度かけても結果は同じ）
     for hp in ('index.html', 'buy.html', 'sell.html', 'consulting.html', '404.html'):
         if os.path.exists(P(hp)):

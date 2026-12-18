@@ -19,11 +19,6 @@
     <div class="kf-sub"><dt>坪単価<small>参考</small></dt><dd><b>{{ '{:,}'.format(s.lo|round|int) }}〜{{ '{:,}'.format(s.hi|round|int) }}<i>万円</i></b><span>取引の半数が入る範囲</span></dd></div>
   </dl>
   <p class="knote">価格は階数・向き・広さ・室内の状態で変わります。坪単価は指標の1つで、国土交通省のデータには階数と向きが含まれません。ご自宅や検討中の住戸の価格は、<a href="{{ site.base }}satei/?b={{ b.id }}&amp;from=bpage_range" data-ev="cta_satei">無料査定</a>でお答えします。</p>{% endif %}
-  <div class="ask">
-    <div class="ask-sell"><p class="ask-ttl">{{ b['マンション名'] }}を売りたい方</p><p>同じ建物の成約事例をもとに、階数・向き・室内の状態を反映した査定価格を根拠つきでお出しします。売却を決めていなくても依頼できます。</p><a class="btn btn-cta" href="{{ site.base }}satei/?b={{ b.id }}&amp;from=bpage_top" data-ev="cta_satei">無料査定を依頼する</a></div>
-    <div class="ask-buy"><p class="ask-ttl">{{ b['マンション名'] }}を買いたい方</p><p>売出中の住戸の有無の確認、気になる住戸の価格が相場に照らして妥当かの判断、資金計画までお答えします。</p><a class="btn" href="{{ site.base }}soudan/?kind=購入&amp;b={{ b.id }}&amp;from=bpage_top" data-ev="cta_sodan">購入の相談をする</a></div>
-    <p class="ask-foot">お電話：<a href="tel:{{ site.tel|replace('-', '') }}" data-ev="tel_click">{{ site.tel }}</a>（9:30〜18:00・火水定休）　<a href="{{ site.line_url }}" target="_blank" rel="noopener" data-ev="line_click">LINEで相談する</a>　相談・査定は無料です。</p>
-  </div>
   <table class="ptable"><tbody>
     <tr><th>所在地</th><td>{{ b['所在地'] }}</td><th>建築年月</th><td>{{ b.built_txt }}</td><th>総戸数</th><td>{{ b['総戸数'] }}戸</td></tr>
     <tr><th>交通</th><td>{{ b.walk_txt }}<span class="psub2">利用路線：{{ b.lines_all }}</span></td><th>構造</th><td colspan="3">{{ b['構造'] }}・地上{{ b['地上階数'] }}階{% if b['地下階数'] and b['地下階数'] != '0' %}地下{{ b['地下階数'] }}階{% endif %}建{% if b.struct %}（{{ b.struct }}）{% endif %}</td></tr>
@@ -97,6 +92,15 @@
       <a class="btn btn-gold" href="{{ site.base }}satei/?b={{ b.id }}&amp;from=bpage_latest" data-ev="cta_satei_latest">無料査定を依頼する</a>
     </div>{% endif %}
   </div>
+</section>
+<section class="sec sec-ask" aria-label="売却・購入のご相談">
+<div class="wrap">
+  <div class="ask">
+    <div class="ask-sell"><p class="ask-ttl">{{ b['マンション名'] }}を売りたい方</p><p>同じ建物の成約事例をもとに、階数・向き・室内の状態を反映した査定価格を根拠つきでお出しします。売却を決めていなくても依頼できます。</p><a class="btn btn-cta" href="{{ site.base }}satei/?b={{ b.id }}&amp;from=bpage_top" data-ev="cta_satei">無料査定を依頼する</a></div>
+    <div class="ask-buy"><p class="ask-ttl">{{ b['マンション名'] }}を買いたい方</p><p>売出中の住戸の有無の確認、気になる住戸の価格が相場に照らして妥当かの判断、資金計画までお答えします。</p><a class="btn" href="{{ site.base }}soudan/?kind=購入&amp;b={{ b.id }}&amp;from=bpage_top" data-ev="cta_sodan">購入の相談をする</a></div>
+    <p class="ask-foot">お電話：<a href="tel:{{ site.tel|replace('-', '') }}" data-ev="tel_click">{{ site.tel }}</a>（9:30〜18:00・火水定休）　<a href="{{ site.line_url }}" target="_blank" rel="noopener" data-ev="line_click">LINEで相談する</a>　相談・査定は無料です。</p>
+  </div>
+</div>
 </section>
 
 {% if s %}<section class="sec sec-chart" aria-labelledby="t-ttl">
