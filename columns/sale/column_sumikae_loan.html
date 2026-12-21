@@ -1,0 +1,339 @@
+<h1>住み替えローンで旧居の残債を上乗せしていいか——売却価格が届かないとき、5,400万円の残債の例で追加借入を計算する</h1>
+<style>
+#col-art-body .lead-box { background:#eef3fb; border:1px solid #c2cfe8; border-left:5px solid #0E3273; padding:22px 26px; margin:26px 0; border-radius:0 6px 6px 0; }
+#col-art-body .lead-box p { margin:0; font-size:.95rem; line-height:1.95; color:#22304f; }
+#col-art-body .lead-box .lead-ttl { font-weight:700; color:#0E3273; font-size:1rem; }
+#col-art-body .info-box { background:#f4f6fb; border-left:4px solid #0E3273; padding:20px 24px; margin:28px 0; border-radius:0 4px 4px 0; }
+#col-art-body .info-box p { margin-bottom:8px; font-size:.92rem; line-height:1.85; }
+#col-art-body .info-box p:last-child { margin-bottom:0; }
+#col-art-body .warn-box { background:#fff8f0; border-left:4px solid #D85A30; padding:20px 24px; margin:28px 0; border-radius:0 4px 4px 0; }
+#col-art-body .warn-box p { margin-bottom:8px; font-size:.92rem; line-height:1.85; }
+#col-art-body .warn-box p:last-child { margin-bottom:0; }
+#col-art-body .price-table { width:100%; border-collapse:collapse; margin:24px 0; font-size:.88rem; }
+#col-art-body .price-table th, #col-art-body .price-table td { border:1px solid #e0e0e0; padding:10px 12px; text-align:left; vertical-align:top; line-height:1.7; }
+#col-art-body .price-table th { background:#0E3273; color:#fff; font-weight:600; }
+#col-art-body .price-table td.num { text-align:right; white-space:nowrap; }
+#col-art-body .price-table tr:nth-child(even) td { background:#f7f8fa; }
+#col-art-body .price-table tr.hl td { background:#eef3fb; font-weight:700; color:#0E3273; }
+#col-art-body .check-item { display:flex; gap:14px; align-items:flex-start; padding:16px 18px; margin-bottom:12px; background:#fafbfd; border:1px solid #e8ecf5; border-radius:6px; }
+#col-art-body .check-num { width:34px; height:34px; border-radius:50%; background:#0E3273; color:#fff; display:flex; align-items:center; justify-content:center; font-weight:700; font-size:15px; flex-shrink:0; margin-top:2px; }
+#col-art-body .check-text strong { display:block; margin-bottom:4px; background:none; }
+#col-art-body .check-text p { font-size:.86rem; color:#555; margin:0; }
+#col-art-body .src-box { background:#f7f8fa; border-left:3px solid #8aa0c8; padding:14px 18px; margin:20px 0 28px; font-size:.8rem; color:#666; line-height:1.8; border-radius:0 4px 4px 0; word-break:break-all; }
+#col-art-body .col-faq-item { border:1px solid #e3e7f0; border-radius:6px; padding:16px 20px; margin-bottom:12px; background:#fafbfd; }
+#col-art-body .col-faq-q { font-size:1rem; color:#0E3273; margin:0 0 8px; padding-left:1.6em; text-indent:-1.6em; line-height:1.6; }
+#col-art-body .col-faq-q::before { content:"Q. "; font-weight:700; }
+#col-art-body .col-faq-a p { margin:0; font-size:.9rem; line-height:1.85; padding-left:1.6em; text-indent:-1.6em; }
+#col-art-body .col-faq-a p::before { content:"A. "; font-weight:700; color:#C7A34D; }
+#col-art-body figure { margin:30px 0; }
+#col-art-body figure svg { width:100%; height:auto; display:block; }
+#col-art-body figure img { width:100%; height:auto; border-radius:6px; }
+#col-art-body figcaption { font-size:.8rem; color:#888; margin-top:12px; line-height:1.7; padding:0 8px; text-align:center; }
+#col-art-body .tbl-wrap { overflow-x:auto; -webkit-overflow-scrolling:touch; }
+@media (max-width:600px) { #col-art-body .price-table { font-size:.78rem; } #col-art-body .price-table th, #col-art-body .price-table td { padding:7px 6px; } }
+</style>
+<p>今の家の売却代金で住宅ローンを返しきれないまま、次の家を買いたい。<br>
+そういう住み替えで必ず出てくるのが、旧居の残債を新居のローンに上乗せして借りる「住み替えローン」です。<br>
+結論から言うと、使える場面はありますが、上乗せした額は「売却価格が届かなかった差額」ではなく、「売却価格の下振れも含めて自分で背負う借金」になります。<br>
+この記事では、残債5,400万円・売却価格5,000万円の例で、上乗せ後の借入と月々の返済、売却価格が下がったときの増え方、審査で見られる点、向かない人を整理します。</p>
+
+<div class="lead-box">
+  <p><span class="lead-ttl">■ 30秒で分かる結論</span><br>
+　・住み替えローンは、旧居の残債の不足分と新居の購入資金を、1本のローンでまとめて借りる仕組み<br>
+　・例では、不足580万円を上乗せすると借入は6,060万円から6,640万円に増え、月々の返済は約1.7万円、総返済は約711万円増える<br>
+　・上乗せ額は売却価格しだいで増える。5,000万円で売れる想定が4,400万円になれば、上乗せは1,180万円になる<br>
+　・審査は、年収に対する返済額と新居の担保評価の両方で見られる。通らないときの代わりの手段を先に決めておく<br>
+　・不足分を現金で埋められるなら、まず現金。上乗せは、現金を残したい理由が数字で説明できるときに選ぶ</p>
+</div>
+
+<hr>
+
+<h2>住み替えローンは、何を1本にまとめるローンか</h2>
+
+<p>住み替えローンは、今の家の住宅ローンの残債と、新しい家の購入資金を、まとめて借りるローンです。<br>
+売却代金で旧居のローンを完済できる場合は、普通の住宅ローンで足ります。<br>
+住み替えローンが必要になるのは、売却代金が、残債と売却にかかる費用の合計に届かない場合です。<br>
+この状態を、オーバーローンと呼びます。<br>
+考え方と、足りない場合の選択肢の全体像は、<a href="/columns/zansai-baikyaku/">住宅ローンが残っていても家は売れるか</a>で整理しています。</p>
+
+<p>仕組みとして大事なのは、旧居の抵当権です。<br>
+ローンが残ったままでは、旧居は売れません。<br>
+引渡しの日に、売却代金と、足りない分の資金で残債を完済して、抵当権を外す必要があります。<br>
+住み替えローンは、その足りない分を、新居のローンの実行と同じ日に用意する手段です。<br>
+そのため、多くの金融機関で、旧居を売却することが前提の条件になります。<br>
+新居の融資を実行する日に、旧居の売買契約が済んでいるか、引渡しの日が決まっていることを求められるのが一般的です。<br>
+細かな条件は金融機関ごとに違うので、申し込み前に必ず確認してください。</p>
+
+<p>もう一つ知っておきたいのは、金利の扱いです。<br>
+大手行のなかには、住み替えローンの金利を、通常の住宅ローンと同じ水準にしているところがあります。<br>
+損得は、上乗せした額そのものが、返済と利息でいくらの負担になるかで決まります。</p>
+
+<figure>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 270" role="img" aria-label="旧居の売却代金5,000万円では、残債5,400万円と売却費用180万円の合計5,580万円に580万円足りない。この580万円を新居のローンに上乗せして借りるのが住み替えローン" style="background:#fff;border:1px solid #e5e5e5;border-radius:6px;">
+<g font-family="'Noto Sans JP',sans-serif">
+<text x="300" y="34" font-size="19" fill="#0E3273" text-anchor="middle" font-weight="700">旧居の売却で足りない額</text>
+<text x="300" y="56" font-size="14" fill="#777" text-anchor="middle">70㎡・坪単価約236.1万円で5,000万円で売れた場合</text>
+<text x="20" y="108" font-size="14" fill="#333">必要な額</text>
+<rect x="100" y="88" width="330" height="28" fill="#0E3273"/>
+<text x="265" y="108" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">残債5,400万円</text>
+<rect x="430" y="88" width="30" height="28" fill="#7d8fb3"/>
+<text x="470" y="108" font-size="13" fill="#0E3273" font-weight="700">費用180万円</text>
+<text x="20" y="168" font-size="14" fill="#333">入る額</text>
+<rect x="100" y="148" width="306" height="28" fill="#c8d2e8"/>
+<text x="253" y="168" font-size="13" fill="#0E3273" text-anchor="middle" font-weight="700">売却代金5,000万円</text>
+<rect x="406" y="148" width="54" height="28" fill="#fff" stroke="#0E3273" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="470" y="168" font-size="13" fill="#0E3273" font-weight="700">不足580万円</text>
+<text x="300" y="228" font-size="13" fill="#777" text-anchor="middle">不足の580万円を、現金で出すか、新居のローンに上乗せして借りる</text>
+</g>
+</svg>
+<figcaption>図1：旧居の売却で足りない額。必要な額5,580万円に対して売却代金は5,000万円で、580万円が不足します。</figcaption>
+</figure>
+
+<hr>
+
+<h2>残債5,400万円の例で、上乗せ後の借入と返済を計算する</h2>
+
+<p>次の条件で計算します。<br>
+旧居は70㎡で、5,000万円（坪単価約236.1万円）で売れ、残債は5,400万円、売却の仲介手数料などの費用は180万円とします。<br>
+不足は、5,400万円と180万円の合計から、売却代金5,000万円を引いた580万円です。<br>
+新居は70㎡の中古マンションで6,000万円（坪単価約283.4万円）、購入の諸費用を6%の360万円と見て、必要な資金は6,360万円です。<br>
+このうち300万円を手元の現金から出すと、新居のローンだけなら6,060万円になります。</p>
+
+<p>比べるのは、2つです。<br>
+Aは、不足の580万円を現金で出して、新居のローンは6,060万円にとどめる方法です。<br>
+Bは、580万円を新居のローンに上乗せして、借入を6,640万円にする方法です。<br>
+どちらも、金利は年1.2%の固定、返済期間は35年、元利均等で返すと仮定します。<br>
+この金利は説明用の仮定で、実際の金利は、借りる時期と金融機関、審査で決まります。</p>
+
+<figure>
+<div class="tbl-wrap">
+<table class="price-table">
+  <tr><th>項目</th><th>A：580万円を現金で出す</th><th>B：580万円を上乗せする</th></tr>
+  <tr><td>新居の借入額</td><td class="num">6,060万円</td><td class="num">6,640万円</td></tr>
+  <tr><td>月々の返済額</td><td class="num">約17.7万円</td><td class="num">約19.4万円</td></tr>
+  <tr><td>35年の利息の合計</td><td class="num">約1,364万円</td><td class="num">約1,495万円</td></tr>
+  <tr><td>年収900万円なら年間返済の割合</td><td class="num">約23.6%</td><td class="num">約25.8%</td></tr>
+  <tr class="hl"><td>手元の現金の減り方</td><td class="num">580万円減る</td><td class="num">減らない</td></tr>
+</table>
+</div>
+<figcaption>図2：不足580万円を現金で出す場合（A）と、上乗せする場合（B）の比較。金利1.2%・35年の仮定で、概算です。</figcaption>
+</figure>
+
+<p>Bを選ぶと、月々の返済は約1.7万円増えます。<br>
+35年で見ると、上乗せした580万円に利息の約131万円が加わり、返済は合計で約711万円増えます。<br>
+その代わり、手元の現金は580万円残ります。<br>
+つまり、上乗せは、現金580万円を残すために、利息約131万円を払う選択と読み替えられます。<br>
+この利息を払ってでも、現金を残す理由があるか。<br>
+たとえば、引越しや家具、新居の補修、当面の生活費の備えとして、現金が必要かどうかで答えが変わります。</p>
+
+<p>一方で、現金に十分な余裕があり、Aで払える場合は、Aのほうが総返済は少なくなります。<br>
+住み替えの資金計画は、<a href="/simulator/">資金計画表シミュレーター</a>で、諸費用を含めて組み立ててみてください。<br>
+売却の手取りの出し方は、<a href="/columns/tedori-keisan/">マンション売却の手取りはいくら残るか</a>に書いています。</p>
+
+<hr>
+
+<h2>売却価格が下がると、上乗せはいくら増えるか</h2>
+
+<p>住み替えローンの怖さは、上乗せ額が、売却価格で決まることです。<br>
+上乗せ額は、残債と費用の合計から、売却代金を引いた額です。<br>
+そのため、売却価格が下がれば、その分だけ、上乗せ額が1円単位で増えます。<br>
+5,000万円で売れる前提で組んだ資金計画は、4,700万円でしか売れなかったとたんに、組み直しが必要になります。</p>
+
+<p>先ほどの例で、売却価格を3段階に変えて計算します。<br>
+売却価格が5,000万円（坪単価約236.1万円）なら、上乗せは580万円です。<br>
+4,700万円（坪単価約222.0万円）に下がれば、上乗せは880万円、借入は6,940万円になります。<br>
+4,400万円（坪単価約207.8万円）なら、上乗せは1,180万円、借入は7,240万円になります。</p>
+
+<figure>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 290" role="img" aria-label="売却価格が5,000万円なら上乗せ580万円で月返済約19.4万円、4,700万円なら上乗せ880万円で月返済約20.2万円、4,400万円なら上乗せ1,180万円で月返済約21.1万円" style="background:#fff;border:1px solid #e5e5e5;border-radius:6px;">
+<g font-family="'Noto Sans JP',sans-serif">
+<text x="300" y="34" font-size="19" fill="#0E3273" text-anchor="middle" font-weight="700">売却価格ごとの上乗せ額</text>
+<text x="300" y="56" font-size="14" fill="#777" text-anchor="middle">残債5,400万円・費用180万円・新居の自己資金は変えない場合</text>
+<text x="20" y="112" font-size="14" fill="#333">5,000万円</text>
+<rect x="110" y="92" width="116" height="30" fill="#0E3273"/>
+<text x="236" y="113" font-size="13" fill="#0E3273" font-weight="700">上乗せ580万円／月約19.4万円</text>
+<text x="20" y="172" font-size="14" fill="#333">4,700万円</text>
+<rect x="110" y="152" width="176" height="30" fill="#7d8fb3"/>
+<text x="296" y="173" font-size="13" fill="#0E3273" font-weight="700">880万円／月約20.2万円</text>
+<text x="20" y="232" font-size="14" fill="#333">4,400万円</text>
+<rect x="110" y="212" width="236" height="30" fill="#c8d2e8"/>
+<text x="356" y="233" font-size="13" fill="#0E3273" font-weight="700">1,180万円／月約21.1万円</text>
+<text x="300" y="274" font-size="12" fill="#777" text-anchor="middle">金利1.2%・35年・元利均等の仮定。借入は6,060万円に上乗せ額を足した額</text>
+</g>
+</svg>
+<figcaption>図3：売却価格ごとの上乗せ額と月返済。売却価格が600万円下がると、上乗せは倍以上になります。</figcaption>
+</figure>
+
+<p>売却価格が600万円下がっただけで、上乗せは580万円から1,180万円に増えます。<br>
+月々の返済は約19.4万円から約21.1万円になり、年収900万円なら、年間返済の割合は約25.8%から約28.2%に上がります。<br>
+返済の割合は、金融機関が審査で見る数字の一つです。<br>
+売却価格が下がると、借りたい額が増えるうえに、審査も通りにくくなる、という二重の影響を受けます。</p>
+
+<div class="warn-box">
+  <p>売却価格は、買い手がつくまで確定しません。</p>
+  <p>住み替えローンの審査を、売却の契約前に進めると、売却価格が見込みより下がったときに、借入額を組み直す必要が出ます。</p>
+  <p>査定額の上限ではなく、現実に売れそうな価格で組むのが、安全です。</p>
+</div>
+
+<p>売り出し価格をどう決めるかで、この下振れの幅は変わります。<br>
+考え方は、<a href="/columns/uridashi-kakaku/">売り出し価格の決め方</a>で整理しています。</p>
+
+<hr>
+
+<h2>審査で見られる点と、通らないときの代わりの手段</h2>
+
+<p>住み替えローンの審査は、普通の住宅ローンより、見られる点が増えます。<br>
+通常の審査項目である年収、勤続年数、ほかの借入、健康状態などに加えて、次の点が加わります。</p>
+
+<ul>
+<li>旧居の売却の見通し。売買契約書の写しや、媒介契約、査定書を求められることがあります。</li>
+<li>旧居の残債と、売却価格の差。差が大きいほど、上乗せ後の借入が膨らみ、審査は厳しくなります。</li>
+<li>新居の担保評価に対する借入の割合。上乗せした借入が、新居の評価額を上回ると、融資額が絞られることがあります。</li>
+<li>返済負担率。旧居のローンが残っているあいだの二重返済が起きる場合は、その期間も含めて見られます。</li>
+</ul>
+
+<p>図の例のBでは、借入6,640万円に対して、新居の価格が6,000万円です。<br>
+借入が物件価格を上回る形になり、金融機関によっては、ここで融資額が絞られます。<br>
+上乗せを前提にするときは、新居の物件を決める前に、金融機関に事前審査を出しておくのが安全です。<br>
+事前審査と本審査の違いは、<a href="/columns/jizen-shinsa-honshinsa/">住宅ローンの事前審査に通っても本審査で落ちる理由</a>で整理しています。</p>
+
+<figure>
+<div class="tbl-wrap">
+<table class="price-table">
+  <tr><th>審査で見られる点</th><th>厳しくなる状況</th><th>先に打てる手</th></tr>
+  <tr><td>年収に対する返済額</td><td>上乗せで月返済が増え、年間返済の割合が高い</td><td>借入額を減らす、期間を長くする、現金を足す</td></tr>
+  <tr><td>新居の担保評価</td><td>借入が物件価格を上回る</td><td>物件価格を下げる、現金で諸費用を払う</td></tr>
+  <tr><td>旧居の売却の見通し</td><td>売却の契約が済んでいない、価格が高すぎる</td><td>売却価格を見直して先に契約する</td></tr>
+  <tr><td>二重返済の期間</td><td>購入先行で、旧居の売却が遅れる</td><td>売却先行にする、引渡し猶予を付ける</td></tr>
+</table>
+</div>
+<figcaption>図4：審査で見られる点と、先に打てる手。上乗せ前提の住み替えは、通らない場合の代わりを決めてから動きます。</figcaption>
+</figure>
+
+<p>審査が通らなかったときの代わりは、主に3つです。<br>
+1つ目は、新居の予算を下げることです。<br>
+上乗せを前提にした予算は、売却が思うように進まなかったときに、いちばん早く破綻します。<br>
+2つ目は、売却の時期を遅らせて、残債をさらに減らしてから売ることです。<br>
+ただし、時期を遅らせるあいだにも、相場は動きます。<br>
+3つ目は、売却と購入の順番を入れ替えることです。<br>
+売却先行にして、売却価格を確定させてから、新居のローンを組めば、上乗せ額の下振れは起きません。<br>
+順番の考え方は、<a href="/columns/kaikae-junban/">住み替えは売却先行か購入先行か</a>で整理しています。</p>
+
+<hr>
+
+<h2>住宅ローン控除と税金への影響、向かない人</h2>
+
+<p>住み替えローンには、住宅ローン控除への影響もあります。<br>
+国税庁は、住宅ローン控除の対象になる借入金を、住宅の取得などのために直接必要な借入金等としています。<br>
+旧居の残債を返すために借りた部分は、新居の取得のための借入とは言えないため、控除の対象になるのは、新居の購入に充てた部分です。<br>
+控除の計算の基礎には、年末のローン残高と、住宅の取得対価のうち少ないほうの額が使われます。<br>
+実際の区分は、金融機関の証明書と税務署の判断になるので、確定申告の前に、税務署か税理士に確認してください。</p>
+
+<p>例のBでは、新居の購入に充てた借入が6,060万円、旧居の返済に充てた借入が580万円です。<br>
+2026年以降の中古の借入限度額は、省エネ性能の証明がない住宅で2,000万円、省エネ基準適合で2,000万円、認定住宅・ZEH水準で3,500万円です。<br>
+どの区分でも、6,060万円は限度額を上回ります。<br>
+そのため、この例では、上乗せの有無で、控除額は変わりません。<br>
+借入が少ない世帯では、上乗せ部分が控除の対象外であることが、差になる場合があります。<br>
+控除の仕組みと限度額は、<a href="/columns/loan-kojo/">住宅ローン控除はいくら戻るか</a>に書いています。</p>
+
+<p>もう一つの税金の論点は、旧居の売却で損が出る場合です。<br>
+売却の損は、一定の条件を満たすと、給与などほかの所得と通算できます。<br>
+新居のローンの返済期間が10年以上であることなど、条件は細かく決まっています。<br>
+この特例が使えるかどうかで、住み替え全体の手取りが変わります。<br>
+詳しくは、<a href="/columns/sonshitsu-tsusan/">マンションを損して売ったときの税金</a>で、5,400万円の残債の例を使って整理しています。</p>
+
+<p>住み替えローンが向かない人も、はっきりしています。<br>
+次のような人は、上乗せを前提にしないほうが安全です。</p>
+
+<ul>
+<li>旧居の売却価格の見通しが、査定1社分の数字しかない人。</li>
+<li>上乗せ後の年間返済の割合が、年収の30%を超える人（目安）。</li>
+<li>旧居の売却が決まる前に、新居の契約を急ぐ人。</li>
+<li>上乗せで、借入が新居の価格を上回る人。物件の価値より多い借金を、長く背負うことになります。</li>
+<li>将来、また売却や住み替えを考える可能性が高い人。借入が物件の価値を上回っていると、次の売却でも、オーバーローンになりやすくなります。</li>
+</ul>
+
+<p>最後の点は、出口から見た最も大きなリスクです。<br>
+新居は、買った直後の売却価格が、購入価格より下がる場合があります。<br>
+そこへ上乗せした借入が乗ると、数年後に売るときにも、残債が売却価格を上回りがちです。<br>
+資産性の高い物件を選ぶことが、上乗せのリスクを小さくする、いちばんの手段になります。</p>
+
+<hr>
+
+<h2>申し込む前の順番と、よくある質問</h2>
+
+<p>住み替えローンを使う可能性があるときの順番は、次のとおりです。<br>
+先に売却の見通しを固めて、そのあとで新居の予算を決めます。<br>
+新居を先に決めてしまうと、旧居の売却価格に無理が出ます。</p>
+
+<figure>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 270" role="img" aria-label="住み替えローンを検討する順番。残債の確認、複数社の査定、売却価格を低めに置いた資金計画、事前審査、売却の契約、新居の契約と融資の実行" style="background:#fff;border:1px solid #e5e5e5;border-radius:6px;">
+<g font-family="'Noto Sans JP',sans-serif">
+<text x="300" y="34" font-size="19" fill="#0E3273" text-anchor="middle" font-weight="700">申し込み前の順番</text>
+<rect x="20" y="70" width="170" height="60" rx="4" fill="#fff" stroke="#0E3273" stroke-width="2"/>
+<text x="105" y="94" font-size="13" fill="#0E3273" text-anchor="middle" font-weight="700">1 残債の確認</text>
+<text x="105" y="114" font-size="12" fill="#333" text-anchor="middle">返済予定表で最新額</text>
+<rect x="215" y="70" width="170" height="60" rx="4" fill="#fff" stroke="#0E3273" stroke-width="2"/>
+<text x="300" y="94" font-size="13" fill="#0E3273" text-anchor="middle" font-weight="700">2 複数社の査定</text>
+<text x="300" y="114" font-size="12" fill="#333" text-anchor="middle">価格の幅をつかむ</text>
+<rect x="410" y="70" width="170" height="60" rx="4" fill="#fff" stroke="#0E3273" stroke-width="2"/>
+<text x="495" y="94" font-size="13" fill="#0E3273" text-anchor="middle" font-weight="700">3 低めの価格で計画</text>
+<text x="495" y="114" font-size="12" fill="#333" text-anchor="middle">上乗せの上限を決める</text>
+<rect x="20" y="160" width="170" height="60" rx="4" fill="#fff" stroke="#0E3273" stroke-width="2"/>
+<text x="105" y="184" font-size="13" fill="#0E3273" text-anchor="middle" font-weight="700">4 事前審査</text>
+<text x="105" y="204" font-size="12" fill="#333" text-anchor="middle">上乗せ込みで申し込む</text>
+<rect x="215" y="160" width="170" height="60" rx="4" fill="#fff" stroke="#0E3273" stroke-width="2"/>
+<text x="300" y="184" font-size="13" fill="#0E3273" text-anchor="middle" font-weight="700">5 売却の契約</text>
+<text x="300" y="204" font-size="12" fill="#333" text-anchor="middle">価格と引渡し日を確定</text>
+<rect x="410" y="160" width="170" height="60" rx="4" fill="#0E3273"/>
+<text x="495" y="184" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">6 新居の契約・融資</text>
+<text x="495" y="204" font-size="12" fill="#fff" text-anchor="middle">同日に旧居を完済</text>
+<text x="300" y="250" font-size="12" fill="#777" text-anchor="middle">売却の価格を確定させてから、新居の借入額を最終決定する</text>
+</g>
+</svg>
+<figcaption>図5：住み替えローンを検討する順番。売却の見通しを固めてから、新居の借入額を決めます。</figcaption>
+</figure>
+
+<section class="col-faq">
+<div class="col-faq-item">
+  <h3 class="col-faq-q">旧居が売れる前に、住み替えローンを申し込めますか。</h3>
+  <div class="col-faq-a"><p>事前審査は、売却の契約前でも受けられる金融機関があります。<br>
+ただし、融資の実行は、旧居の売却の契約か、引渡しの日が決まったあとが一般的です。<br>
+条件は金融機関で違うので、申し込み前に確認してください。</p></div>
+</div>
+
+<div class="col-faq-item">
+  <h3 class="col-faq-q">旧居の売却が遅れた場合は、どうなりますか。</h3>
+  <div class="col-faq-a"><p>購入先行で、旧居のローンと新居のローンを同時に返す期間が長引くと、返済の負担が増えます。<br>
+金融機関によっては、旧居の売却まで、元金の返済を据え置ける場合があります。<br>
+据え置きの期間と条件は、契約前に確認してください。</p></div>
+</div>
+
+<div class="col-faq-item">
+  <h3 class="col-faq-q">親や親族から借りて、不足を埋めてもよいですか。</h3>
+  <div class="col-faq-a"><p>借りること自体はできますが、国税庁は、親族や知人からの借入金を、住宅ローン控除の対象にならないとしています。<br>
+贈与になる場合は、贈与税の確認も必要です。<br>
+税理士か税務署にご相談ください。</p></div>
+</div>
+</section>
+
+<hr>
+
+<h2>まとめ</h2>
+
+<div class="info-box">
+  <p>住み替えローンの要点</p>
+  <p>・旧居の残債の不足分と新居の購入資金を、1本のローンでまとめて借りる仕組み。売却が前提</p>
+  <p>・例では、不足580万円の上乗せで、借入6,640万円、月約19.4万円、総返済は約711万円増える</p>
+  <p>・上乗せは売却価格しだいで増える。売却価格が600万円下がると、上乗せは1,180万円になる</p>
+  <p>・審査は年収と新居の担保評価の両方で見られる。通らないときの代わりを先に決める</p>
+  <p>・現金で埋められるなら現金が総返済は少ない。上乗せは、現金を残す理由が数字で言えるときに選ぶ</p>
+</div>
+
+<p>上乗せは、手元の現金を守る代わりに、売却価格の下振れを自分で背負う選択です。<br>
+使うなら、売却価格を低めに置いた資金計画で、上乗せの上限を先に決めてから動いてください。<br>
+自分の部屋の価格の水準は、<a href="/souba/member/">自宅価格ウォッチ</a>でおおよそ先につかめます。<br>
+売却価格の見通しを複数社で比べたいときは、<a href="/satei/">無料売却査定</a>をご利用ください。<br>
+個別のご相談はいつでもお受けしています。</p>
+
+<div class="src-box">参考資料：国税庁 タックスアンサー「住宅借入金等特別控除の対象となる住宅ローン等」「住宅借入金等特別控除の控除額の計算」（コード1225・1213）、国土交通省「住宅ローン減税」、国土交通省「令和8年度税制改正概要」、みずほ銀行・りそな銀行「住み替えローン」の商品案内（金融機関ごとの条件の例として確認）。金利、返済額は説明用の仮定による試算です。</div>

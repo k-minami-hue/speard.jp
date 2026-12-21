@@ -1,6 +1,21 @@
 {
  "columns": [
   {
+   "id": "sumikae-loan",
+   "category": "sell",
+   "tags": [
+    "売却編"
+   ],
+   "tag": "売却編",
+   "title": "住み替えローンで旧居の残債を上乗せしていいか——売却価格が届かないとき、5,400万円の残債の例で追加借入を計算する",
+   "date": "2026.12.21",
+   "hero": "/columns/hero/sumikae-loan.jpg",
+   "thumb": "/columns/hero/sumikae-loan-thumb.jpg",
+   "file": "columns/sale/column_sumikae_loan.html",
+   "description": "住み替えローンは旧居の残債の不足分を新居のローンに上乗せして借りる仕組みです。不足580万円を上乗せすると月返済は約1.7万円、総返済は約711万円増えます。売却価格が下がったときの増え方、審査の見られ方、向かない人を整理しました。",
+   "seo_title": "住み替えローンの上乗せはいくら増える？残債の例で計算"
+  },
+  {
    "id": "kosugi-chikunen-souba",
    "category": "sell",
    "tags": [
