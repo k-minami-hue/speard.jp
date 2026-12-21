@@ -1,6 +1,28 @@
 {
  "columns": [
   {
+   "id": "kosugi-chikunen-souba",
+   "category": "sell",
+   "tags": [
+    "売却編"
+   ],
+   "tag": "売却編",
+   "title": "武蔵小杉のマンションは築年数でいくら変わるか——築10年・18年・21年の坪単価と、築年より棟の差が大きい理由",
+   "date": "2026.12.21",
+   "hero": "/columns/hero/kosugi-chikunen-souba.jpg",
+   "thumb": "/columns/hero/kosugi-chikunen-souba-thumb.jpg",
+   "file": "columns/sale/column_kosugi_chikunen_souba.html",
+   "description": "武蔵小杉のタワマンは築年が新しいほど高いとは限りません。相場帳の棟別データで築年帯ごとの坪単価を比べ、築17〜18年の2棟で70㎡約1,230万円の差が出る理由と、築20年前後の売り方を整理しました。",
+   "seo_title": "武蔵小杉のマンションの築年と相場｜棟の差で見る",
+   "hero_credit": {
+    "author": "Asanagi",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+    "source": "https://commons.wikimedia.org/wiki/File%3AMusashi-kosugi_2023-12-10.jpg",
+    "caption": "多摩川の河川敷から見た武蔵小杉のタワーマンション群"
+   }
+  },
+  {
    "id": "kanri-kiyaku",
    "category": "buy",
    "tags": [
