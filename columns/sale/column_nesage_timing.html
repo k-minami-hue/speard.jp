@@ -1,0 +1,358 @@
+<h1>マンションが売れないとき、いつ値下げするか——期間と反響で決める判断軸と、6,000万円を5,700万円に下げた手取りの計算</h1>
+<style>
+#col-art-body .lead-box { background:#eef3fb; border:1px solid #c2cfe8; border-left:5px solid #0E3273; padding:22px 26px; margin:26px 0; border-radius:0 6px 6px 0; }
+#col-art-body .lead-box p { margin:0; font-size:.95rem; line-height:1.95; color:#22304f; }
+#col-art-body .lead-box .lead-ttl { font-weight:700; color:#0E3273; font-size:1rem; }
+#col-art-body .info-box { background:#f4f6fb; border-left:4px solid #0E3273; padding:20px 24px; margin:28px 0; border-radius:0 4px 4px 0; }
+#col-art-body .info-box p { margin-bottom:8px; font-size:.92rem; line-height:1.85; }
+#col-art-body .info-box p:last-child { margin-bottom:0; }
+#col-art-body .warn-box { background:#fff8f0; border-left:4px solid #D85A30; padding:20px 24px; margin:28px 0; border-radius:0 4px 4px 0; }
+#col-art-body .warn-box p { margin-bottom:8px; font-size:.92rem; line-height:1.85; }
+#col-art-body .warn-box p:last-child { margin-bottom:0; }
+#col-art-body .price-table { width:100%; border-collapse:collapse; margin:24px 0; font-size:.88rem; }
+#col-art-body .price-table th, #col-art-body .price-table td { border:1px solid #e0e0e0; padding:10px 12px; text-align:left; vertical-align:top; line-height:1.7; }
+#col-art-body .price-table th { background:#0E3273; color:#fff; font-weight:600; }
+#col-art-body .price-table td.num { text-align:right; white-space:nowrap; }
+#col-art-body .price-table tr:nth-child(even) td { background:#f7f8fa; }
+#col-art-body .price-table tr.hl td { background:#eef3fb; font-weight:700; color:#0E3273; }
+#col-art-body .check-item { display:flex; gap:14px; align-items:flex-start; padding:16px 18px; margin-bottom:12px; background:#fafbfd; border:1px solid #e8ecf5; border-radius:6px; }
+#col-art-body .check-num { width:34px; height:34px; border-radius:50%; background:#0E3273; color:#fff; display:flex; align-items:center; justify-content:center; font-weight:700; font-size:15px; flex-shrink:0; margin-top:2px; }
+#col-art-body .check-text strong { display:block; margin-bottom:4px; background:none; }
+#col-art-body .check-text p { font-size:.86rem; color:#555; margin:0; }
+#col-art-body .src-box { background:#f7f8fa; border-left:3px solid #8aa0c8; padding:14px 18px; margin:20px 0 28px; font-size:.8rem; color:#666; line-height:1.8; border-radius:0 4px 4px 0; word-break:break-all; }
+#col-art-body .col-faq-item { border:1px solid #e3e7f0; border-radius:6px; padding:16px 20px; margin-bottom:12px; background:#fafbfd; }
+#col-art-body .col-faq-q { font-size:1rem; color:#0E3273; margin:0 0 8px; padding-left:1.6em; text-indent:-1.6em; line-height:1.6; }
+#col-art-body .col-faq-q::before { content:"Q. "; font-weight:700; }
+#col-art-body .col-faq-a p { margin:0; font-size:.9rem; line-height:1.85; padding-left:1.6em; text-indent:-1.6em; }
+#col-art-body .col-faq-a p::before { content:"A. "; font-weight:700; color:#C7A34D; }
+#col-art-body figure { margin:30px 0; }
+#col-art-body figure svg { width:100%; height:auto; display:block; }
+#col-art-body figure img { width:100%; height:auto; border-radius:6px; }
+#col-art-body figcaption { font-size:.8rem; color:#888; margin-top:12px; line-height:1.7; padding:0 8px; text-align:center; }
+#col-art-body .tbl-wrap { overflow-x:auto; -webkit-overflow-scrolling:touch; }
+@media (max-width:600px) { #col-art-body .price-table { font-size:.78rem; } #col-art-body .price-table th, #col-art-body .price-table td { padding:7px 6px; } }
+</style>
+<p>売り出して2か月が過ぎたのに、内見が入らない。<br>
+不動産会社からは「そろそろ値下げを」と言われるが、下げるタイミングも、下げ幅も分からない。<br>
+結論から言うと、値下げの判断は「売り出してからの期間」と「反響の止まっている場所」の2つで決められます。<br>
+そして、今の首都圏の中古マンションは、売り物が増えて成約が減っている局面です。<br>
+待てば上がる前提で粘ると、待っている間の費用と相場の下振れを、売主が背負うことになります。<br>
+この記事では、6,000万円で売り出した例で、値下げ幅ごとの手取りと、待つコストを計算します。</p>
+
+<div class="lead-box">
+  <p><span class="lead-ttl">■ 30秒で分かる結論</span><br>
+　・値下げは、期間（媒介契約の3か月の区切り）と、反響が止まる場所（問い合わせ・内見・申込み）の2点で判断する<br>
+　・東日本レインズの2026年11月度では、首都圏の中古マンションの成約は前年同月比マイナス23.7%、在庫は同プラス29.9%<br>
+　・6,000万円を5,700万円に下げると、仲介手数料も下がるため、手取りの減りは約290万円。約300万円ではない<br>
+　・売らずに6か月待つと、保有費だけで約47万円。下げずに済む見込みが6割近くなければ、待つほうが不利になる計算<br>
+　・下げ幅は、検索で見つかる価格帯の境目をまたぐかで決める。小刻みに何度も下げるのは避ける</p>
+</div>
+
+<hr>
+
+<h2>今の市場は、売り物が増えて成約が減っている</h2>
+
+<p>値下げの判断は、自分の部屋だけでなく、市場全体の動きと合わせて見る必要があります。<br>
+東日本不動産流通機構（東日本レインズ）の月例速報によると、2026年11月の首都圏の中古マンションは、成約が3,386件で前年同月比マイナス23.7%、8か月連続の減少です。<br>
+一方、在庫は56,074件で前年同月比プラス29.9%、9か月連続の増加です。<br>
+成約㎡単価は75.08万円（坪単価に直すと約248.2万円）で、前年同月比マイナス8.7%、7か月連続の下落でした。</p>
+
+<p>在庫を成約件数で割ると、2025年11月は約9.7倍、2026年11月は約16.6倍です。<br>
+これは当社の単純な計算で、公式の指標ではありません。<br>
+ただ、買い手が選べる売り物が、1年で目に見えて増えたことは分かります。<br>
+同じ価格帯で競合する物件が増えれば、同じ価格のままでは、見比べられて選ばれにくくなります。</p>
+
+<figure>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" role="img" aria-label="首都圏の中古マンション。成約件数は2025年11月の4,435件から2026年11月の3,386件へ減少。在庫件数は43,156件から56,074件へ増加" style="background:#fff;border:1px solid #e5e5e5;border-radius:6px;">
+<g font-family="'Noto Sans JP',sans-serif">
+<text x="300" y="30" font-size="18" fill="#0E3273" text-anchor="middle" font-weight="700">首都圏の中古マンション、1年でどう変わったか</text>
+<text x="150" y="62" font-size="14" fill="#333" text-anchor="middle" font-weight="700">成約件数</text>
+<rect x="70" y="80" width="60" height="150" fill="#c8d2e8"/>
+<text x="100" y="74" font-size="13" fill="#333" text-anchor="middle">4,435件</text>
+<rect x="170" y="115.5" width="60" height="114.5" fill="#0E3273"/>
+<text x="200" y="109" font-size="13" fill="#0E3273" text-anchor="middle" font-weight="700">3,386件</text>
+<text x="450" y="62" font-size="14" fill="#333" text-anchor="middle" font-weight="700">在庫件数</text>
+<rect x="370" y="114.6" width="60" height="115.4" fill="#c8d2e8"/>
+<text x="400" y="108" font-size="13" fill="#333" text-anchor="middle">43,156件</text>
+<rect x="470" y="80" width="60" height="150" fill="#0E3273"/>
+<text x="500" y="74" font-size="13" fill="#0E3273" text-anchor="middle" font-weight="700">56,074件</text>
+<line x1="50" y1="230" x2="550" y2="230" stroke="#999" stroke-width="1"/>
+<text x="100" y="250" font-size="12" fill="#555" text-anchor="middle">2025年11月</text>
+<text x="200" y="250" font-size="12" fill="#555" text-anchor="middle">2026年11月</text>
+<text x="400" y="250" font-size="12" fill="#555" text-anchor="middle">2025年11月</text>
+<text x="500" y="250" font-size="12" fill="#555" text-anchor="middle">2026年11月</text>
+<text x="300" y="282" font-size="12" fill="#777" text-anchor="middle">出典：東日本レインズ 月例マーケットウォッチ 2026年11月度</text>
+</g>
+</svg>
+<figcaption>図1：首都圏の中古マンションの成約件数と在庫件数。成約は減り、在庫は増えています。</figcaption>
+</figure>
+
+<p>ただし、数字の読み方には注意が必要です。<br>
+同じ月の成約物件の平均築年数は、前年の約27.0年から約29.2年に上がっています。<br>
+築年数の高い物件の成約が増えると、㎡単価の平均は下がって見えます。<br>
+そのため、マイナス8.7%は、そのまま自分の部屋の下落率にはなりません。<br>
+自分の部屋の水準は、同じマンションや近い条件の成約事例で見るのが確実です。<br>
+売り出し価格の置き方そのものは、<a href="/columns/uridashi-kakaku/">売り出し価格の決め方</a>に整理しています。</p>
+
+<hr>
+
+<h2>値下げの前に、反響が止まっている場所を確認する</h2>
+
+<p>売れない理由は、価格だけとは限りません。<br>
+値下げが効くのは、価格が原因のときです。<br>
+原因が写真や掲載内容、室内の状態なら、価格を下げても反応は戻りにくく、下げ損になります。<br>
+そこで、売り出しから1か月ほど経った時点で、次の3つの数字を不動産会社に出してもらいます。<br>
+ポータルサイトの閲覧数、問い合わせ数、内見数です。</p>
+
+<p>閲覧は多いのに問い合わせが少ないなら、価格を見て離れている可能性があります。<br>
+問い合わせは入るのに内見が少ないなら、写真・間取り図・掲載文の見せ方が弱いか、案内の日程が合っていないことが考えられます。<br>
+内見はあるのに申込みが入らないなら、価格と室内の状態の両方を疑います。<br>
+内見後の感想は、案内した担当者を通じて聞けます。<br>
+「他の部屋と比べて高い」という声が複数あれば、値下げの根拠になります。</p>
+
+<figure>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" role="img" aria-label="反響の止まる場所で打つ手が違う。問い合わせが少ないなら価格と掲載内容を見直し、内見が少ないなら写真と案内の日程、内見はあるが申込みがないなら価格と室内の状態を見直す" style="background:#fff;border:1px solid #e5e5e5;border-radius:6px;">
+<g font-family="'Noto Sans JP',sans-serif">
+<text x="300" y="30" font-size="18" fill="#0E3273" text-anchor="middle" font-weight="700">反響が止まる場所で、打つ手が違う</text>
+<rect x="20" y="52" width="160" height="56" rx="4" fill="#0E3273"/>
+<text x="100" y="86" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">1 問い合わせ</text>
+<rect x="220" y="52" width="160" height="56" rx="4" fill="#0E3273"/>
+<text x="300" y="86" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">2 内見</text>
+<rect x="420" y="52" width="160" height="56" rx="4" fill="#0E3273"/>
+<text x="500" y="86" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">3 申込み</text>
+<path d="M184 80 L216 80 M208 74 L216 80 L208 86" stroke="#0E3273" stroke-width="2" fill="none"/>
+<path d="M384 80 L416 80 M408 74 L416 80 L408 86" stroke="#0E3273" stroke-width="2" fill="none"/>
+<rect x="20" y="130" width="160" height="130" rx="4" fill="#fff" stroke="#0E3273" stroke-width="2"/>
+<text x="100" y="156" font-size="13" fill="#0E3273" text-anchor="middle" font-weight="700">ここで止まるなら</text>
+<text x="100" y="182" font-size="13" fill="#333" text-anchor="middle">価格が高く見える</text>
+<text x="100" y="204" font-size="13" fill="#333" text-anchor="middle">掲載内容が弱い</text>
+<text x="100" y="236" font-size="13" fill="#0E3273" text-anchor="middle" font-weight="700">価格・掲載を見直す</text>
+<rect x="220" y="130" width="160" height="130" rx="4" fill="#fff" stroke="#0E3273" stroke-width="2"/>
+<text x="300" y="156" font-size="13" fill="#0E3273" text-anchor="middle" font-weight="700">ここで止まるなら</text>
+<text x="300" y="182" font-size="13" fill="#333" text-anchor="middle">写真・間取り図が弱い</text>
+<text x="300" y="204" font-size="13" fill="#333" text-anchor="middle">案内の日程が合わない</text>
+<text x="300" y="236" font-size="13" fill="#0E3273" text-anchor="middle" font-weight="700">見せ方を直す</text>
+<rect x="420" y="130" width="160" height="130" rx="4" fill="#fff" stroke="#0E3273" stroke-width="2"/>
+<text x="500" y="156" font-size="13" fill="#0E3273" text-anchor="middle" font-weight="700">ここで止まるなら</text>
+<text x="500" y="182" font-size="13" fill="#333" text-anchor="middle">価格と室内の状態</text>
+<text x="500" y="204" font-size="13" fill="#333" text-anchor="middle">競合との差</text>
+<text x="500" y="236" font-size="13" fill="#0E3273" text-anchor="middle" font-weight="700">値下げを検討する</text>
+<text x="300" y="286" font-size="12" fill="#777" text-anchor="middle">値下げが効くのは、価格が原因のとき</text>
+</g>
+</svg>
+<figcaption>図2：反響が止まる場所ごとの打つ手。値下げが効くのは、価格が原因のときです。</figcaption>
+</figure>
+
+<hr>
+
+<h2>期間で見る、値下げのタイミング</h2>
+
+<p>期間の区切りとして使いやすいのが、媒介契約の期間です。<br>
+専任媒介契約と専属専任媒介契約の有効期間は、3か月が上限と定められています。<br>
+専任媒介では、不動産会社は2週間に1回以上、売主に活動状況を報告する義務があります。<br>
+専属専任媒介では、この頻度が1週間に1回以上です。<br>
+専任・専属専任で依頼した場合、物件情報はレインズに契約から7日以内（休業日を除く）に登録されます。<br>
+つまり、売り出しから最初の2週間で、反響の有無はほぼ見えてきます。</p>
+
+<p>当社が実務でおすすめする目安は、次のとおりです。<br>
+これは統計ではなく、売主と相談するときの区切りの考え方です。<br>
+最初の2週間は、売り出し価格を変えずに反響を見ます。<br>
+1か月の時点で、内見が入っていなければ、価格より先に見せ方を直します。<br>
+2か月の時点で、内見はあるのに申込みがなければ、値下げ幅を決めます。<br>
+3か月の満了時に、媒介契約の更新、不動産会社の変更、売り方の変更を決めます。</p>
+
+<figure>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 270" role="img" aria-label="媒介契約3か月のタイムライン。売り出し、2週間で最初の報告、1か月で内見数を確認して見せ方を直す、2か月で値下げ幅を決める、3か月で契約満了と更新・切り替えを判断する" style="background:#fff;border:1px solid #e5e5e5;border-radius:6px;">
+<g font-family="'Noto Sans JP',sans-serif">
+<text x="300" y="30" font-size="18" fill="#0E3273" text-anchor="middle" font-weight="700">媒介契約3か月の動き方の目安</text>
+<line x1="50" y1="100" x2="550" y2="100" stroke="#0E3273" stroke-width="3"/>
+<circle cx="50" cy="100" r="9" fill="#0E3273"/>
+<circle cx="150" cy="100" r="9" fill="#0E3273"/>
+<circle cx="250" cy="100" r="9" fill="#0E3273"/>
+<circle cx="400" cy="100" r="9" fill="#0E3273"/>
+<circle cx="550" cy="100" r="9" fill="#0E3273"/>
+<text x="50" y="78" font-size="13" fill="#0E3273" text-anchor="middle" font-weight="700">売り出し</text>
+<text x="150" y="78" font-size="13" fill="#0E3273" text-anchor="middle" font-weight="700">2週間</text>
+<text x="250" y="78" font-size="13" fill="#0E3273" text-anchor="middle" font-weight="700">1か月</text>
+<text x="400" y="78" font-size="13" fill="#0E3273" text-anchor="middle" font-weight="700">2か月</text>
+<text x="550" y="78" font-size="13" fill="#0E3273" text-anchor="middle" font-weight="700">3か月</text>
+<text x="50" y="140" font-size="12" fill="#333" text-anchor="middle">価格は</text>
+<text x="50" y="158" font-size="12" fill="#333" text-anchor="middle">変えない</text>
+<text x="150" y="140" font-size="12" fill="#333" text-anchor="middle">最初の報告で</text>
+<text x="150" y="158" font-size="12" fill="#333" text-anchor="middle">反響を確認</text>
+<text x="250" y="140" font-size="12" fill="#333" text-anchor="middle">内見が無ければ</text>
+<text x="250" y="158" font-size="12" fill="#333" text-anchor="middle">見せ方を直す</text>
+<text x="400" y="140" font-size="12" fill="#333" text-anchor="middle">内見あり・申込み無し</text>
+<text x="400" y="158" font-size="12" fill="#333" text-anchor="middle">なら値下げ幅を決める</text>
+<text x="545" y="140" font-size="12" fill="#333" text-anchor="middle">更新・会社変更・</text>
+<text x="545" y="158" font-size="12" fill="#333" text-anchor="middle">売り方を決める</text>
+<rect x="150" y="190" width="400" height="34" rx="4" fill="#eef3fb" stroke="#0E3273"/>
+<text x="350" y="212" font-size="13" fill="#0E3273" text-anchor="middle" font-weight="700">専任は2週間に1回以上、専属専任は1週間に1回以上の報告</text>
+<text x="300" y="256" font-size="12" fill="#777" text-anchor="middle">区切りの考え方であり、統計ではありません</text>
+</g>
+</svg>
+<figcaption>図3：媒介契約3か月の動き方の目安。報告のたびに、反響の数字を確認します。</figcaption>
+</figure>
+
+<p>専任か一般かの選び方は、<a href="/columns/baikai-keiyaku/">媒介契約は専任か一般か</a>で詳しく書いています。<br>
+報告が届かない、反響の数字を出してもらえない場合は、値下げの前に、その会社に任せ続けるかを考える材料になります。</p>
+
+<hr>
+
+<h2>値下げ幅はいくらにするか——6,000万円を5,700万円にした例</h2>
+
+<p>次の条件で計算します。<br>
+70㎡のマンションを、6,000万円（坪単価約283.4万円）で売り出しました。<br>
+住宅ローンの残債は4,000万円で、仲介手数料は上限額（売買価格×3%＋6万円、消費税10%）で見ます。<br>
+抹消登記などの諸費用と税金は、ここでは含めません。</p>
+
+<p>この条件だと、6,000万円で売れたときの仲介手数料は約204.6万円、手元に残るのは約1,795万円です。<br>
+300万円下げて5,700万円（坪単価約269.2万円）で売れると、手数料は約194.7万円に下がり、手元に残るのは約1,505万円です。<br>
+値下げは300万円でも、手取りの減りは約290万円です。<br>
+さらに300万円下げて5,400万円（坪単価約255.0万円）になると、手数料は約184.8万円、手元に残るのは約1,215万円です。</p>
+
+<figure>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 270" role="img" aria-label="売却価格ごとの手取り。6,000万円なら約1,795万円、5,700万円なら約1,505万円、5,400万円なら約1,215万円" style="background:#fff;border:1px solid #e5e5e5;border-radius:6px;">
+<g font-family="'Noto Sans JP',sans-serif">
+<text x="300" y="30" font-size="18" fill="#0E3273" text-anchor="middle" font-weight="700">売却価格ごとの手取り</text>
+<text x="300" y="50" font-size="12" fill="#777" text-anchor="middle">残債4,000万円・仲介手数料は上限額・他の費用と税金は除く</text>
+<text x="20" y="97" font-size="13" fill="#333">6,000万円</text>
+<rect x="110" y="78" width="359" height="28" fill="#0E3273"/>
+<text x="476" y="97" font-size="13" fill="#0E3273" font-weight="700">約1,795万円</text>
+<text x="20" y="147" font-size="13" fill="#333">5,700万円</text>
+<rect x="110" y="128" width="301" height="28" fill="#7d8fb3"/>
+<text x="418" y="147" font-size="13" fill="#0E3273" font-weight="700">約1,505万円</text>
+<text x="20" y="197" font-size="13" fill="#333">5,400万円</text>
+<rect x="110" y="178" width="243" height="28" fill="#c8d2e8"/>
+<text x="360" y="197" font-size="13" fill="#0E3273" font-weight="700">約1,215万円</text>
+<text x="300" y="248" font-size="12" fill="#777" text-anchor="middle">300万円下げるごとに、手取りは約290万円減る</text>
+</g>
+</svg>
+<figcaption>図4：売却価格ごとの手取り。値下げ額より、手取りの減りは少しだけ小さくなります。</figcaption>
+</figure>
+
+<p>下げ幅の決め方で、実務上大事なのは、価格の区切りです。<br>
+ポータルサイトの検索は、「6,000万円以下」「5,500万円以下」のように、きりの良い価格で絞り込まれることが多くあります。<br>
+6,000万円ちょうどの物件が、5,980万円に下がっても、見つけてもらえる層は変わりません。<br>
+区切りをまたぐ下げ幅にすれば、検索結果に初めて出る人が増えます。<br>
+小刻みに何度も下げると、そのたびに「まだ下がるかもしれない」と見られ、買い手が待つ理由を与えてしまいます。<br>
+下げるときは、競合の売り出し価格を並べたうえで、一度で区切りをまたぐ幅を選ぶのが基本です。</p>
+
+<p>値下げによる譲渡所得への影響は、<a href="/columns/baikyaku-zeikin/">マンション売却の税金はいくらか</a>で確認できます。<br>
+下げた価格で売ると、利益が減る分、税金も減ります。<br>
+ただし、手取りが増えるわけではありません。</p>
+
+<hr>
+
+<h2>下げずに待つと、いくらかかるか</h2>
+
+<p>値下げしたくない気持ちは自然です。<br>
+ただ、待つあいだにも、費用は出ていきます。<br>
+同じ例で、保有費を月に7.8万円と置きます。<br>
+内訳は、ローン利息が約3.3万円（残債4,000万円、年1.0%の仮定）、管理費と修繕積立金が3.5万円、固定資産税・都市計画税が約1.0万円です。<br>
+6か月待てば、約46.8万円です。</p>
+
+<p>待った結果は、4通りに分けて見ます。<br>
+今すぐ5,700万円に下げて売れたときの手取りが、約1,505万円です。<br>
+6か月待って、5,700万円で売れたなら、そこから46.8万円を引いて約1,459万円です。<br>
+6か月待って、6,000万円のまま売れたなら、約1,749万円で、一番良い結果になります。<br>
+6か月待って、結局5,400万円まで下げたなら、約1,168万円で、今すぐ下げるより約337万円少なくなります。</p>
+
+<figure>
+<div class="tbl-wrap">
+<table class="price-table">
+  <tr><th>選び方</th><th>売れた価格</th><th>手取り（保有費を引いたあと）</th></tr>
+  <tr><td>今すぐ下げて売る</td><td class="num">5,700万円</td><td class="num">約1,505万円</td></tr>
+  <tr><td>6か月待って、同じ価格で売る</td><td class="num">5,700万円</td><td class="num">約1,459万円</td></tr>
+  <tr class="hl"><td>6か月待って、下げずに売れた</td><td class="num">6,000万円</td><td class="num">約1,749万円</td></tr>
+  <tr><td>6か月待って、さらに下げた</td><td class="num">5,400万円</td><td class="num">約1,168万円</td></tr>
+</table>
+</div>
+<figcaption>図5：今すぐ下げる場合と、6か月待つ場合の手取り。保有費は6か月で約46.8万円と仮定しています。</figcaption>
+</figure>
+
+<p>待って6,000万円で売れる場合と、待ってさらに5,400万円まで下がる場合だけを比べると、損得の分かれ目は約58%です。<br>
+つまり、下げずに売れる見込みが6割近くないと、待つほうが期待値で不利になります。<br>
+在庫が増え、成約が減っている局面で、6割以上の見込みを持てる根拠があるかを、自分に問うてみてください。<br>
+この計算は、結果を2つに絞った単純な例で、実際の売れ行きを予測するものではありません。</p>
+
+<div class="warn-box">
+  <p>空き家になっている家を売る場合の注意</p>
+  <p>住まなくなった家は、居住用財産の3,000万円特別控除の期限が付きます。<br>
+住まなくなった日から3年を経過する日の属する年の12月31日までに売る必要があります。<br>
+待っているうちに期限をまたぐと、控除が使えなくなります。<br>
+詳しくは、<a href="/columns/tenkin-uru-kasu/">転勤・海外赴任のマンションは売るか貸すか</a>で整理しています。</p>
+</div>
+
+<hr>
+
+<h2>値下げ以外の選択肢と、値下げが向かないケース</h2>
+
+<p>値下げ以外にも、手があります。<br>
+状況によっては、そちらのほうが向いています。</p>
+
+<figure>
+<div class="tbl-wrap">
+<table class="price-table">
+  <tr><th>選択肢</th><th>向く人</th><th>注意点</th></tr>
+  <tr><td>不動産会社の買取</td><td>期限があり、早く売り切りたい人</td><td>仲介より価格は下がりやすい</td></tr>
+  <tr><td>不動産会社の変更</td><td>報告や反響の数字が出てこない人</td><td>媒介期間の途中は、契約内容を確認する</td></tr>
+  <tr><td>賃貸に出す</td><td>相場の回復を待てる余力がある人</td><td>空室・修繕・管理の費用がかかる</td></tr>
+  <tr><td>いったん売却を見送る</td><td>住み続けられ、急ぐ理由がない人</td><td>住み替えの計画も組み直しが必要</td></tr>
+</table>
+</div>
+<figcaption>図6：値下げ以外の選択肢。向く人と注意点を比べます。</figcaption>
+</figure>
+
+<p>買取は、価格は仲介より下がりやすいものの、売れる時期と金額が早く確定します。<br>
+仲介との比べ方は、<a href="/columns/kaitori-chukai/">マンションは買取か仲介か</a>に書いています。<br>
+住み替えで購入の契約が先に決まっていて、売却の期限がある人は、買取を比較対象に入れておくと、値下げの判断が楽になります。</p>
+
+<p>値下げが向かないのは、残債が売却価格に近く、下げると完済できなくなる人です。<br>
+その場合は、下げる前に、不足分を現金で出せるかを確認します。<br>
+出せないなら、売却を見送って返済を進めるか、賃貸に出す選択のほうが現実的なこともあります。<br>
+また、値下げしても、室内の状態や立地の問題が原因なら、反応は戻りません。<br>
+その場合は、価格以外の理由を先に直すか、買取に切り替えるほうが早く済みます。</p>
+
+<section class="col-faq">
+<div class="col-faq-item">
+  <h3 class="col-faq-q">値下げは、売り出しから何か月で考えればよいですか。</h3>
+  <div class="col-faq-a"><p>目安は、媒介契約の3か月の中の、1か月から2か月の時点です。<br>
+1か月で反響の数字を見て、見せ方を直し、2か月の時点で内見があるのに申込みがなければ、値下げ幅を決めます。<br>
+物件や時期で事情は違うので、不動産会社と数字を見ながら決めてください。</p></div>
+</div>
+
+<div class="col-faq-item">
+  <h3 class="col-faq-q">値下げの理由は、買い手に伝わりますか。</h3>
+  <div class="col-faq-a"><p>値下げの履歴は、ポータルサイトで見られる場合があります。<br>
+そのため、下げる回数を少なくし、一度で区切りをまたぐ幅にするほうが、印象が悪くなりにくいと考えます。</p></div>
+</div>
+
+<div class="col-faq-item">
+  <h3 class="col-faq-q">最初から低めに売り出せば、値下げは要りませんか。</h3>
+  <div class="col-faq-a"><p>低すぎる売り出しは、本来の価格より安く決まるリスクがあります。<br>
+成約事例で水準を確かめたうえで、競合との差が出ない価格に置くのが基本です。<br>
+複数社の査定を並べると、価格の幅をつかみやすくなります。</p></div>
+</div>
+</section>
+
+<hr>
+
+<h2>まとめ</h2>
+
+<div class="info-box">
+  <p>値下げの判断の要点</p>
+  <p>・値下げが効くのは、価格が原因のとき。問い合わせ・内見・申込みのどこで止まっているかを先に確認する</p>
+  <p>・媒介契約の3か月を区切りに、1か月で見せ方、2か月で値下げ幅を決める</p>
+  <p>・6,000万円を5,700万円に下げても、手取りの減りは手数料が下がる分、約290万円</p>
+  <p>・6か月待つと保有費は約46.8万円。下げずに売れる見込みが6割近くなければ、待つほうが不利</p>
+  <p>・下げるなら、価格の区切りをまたぐ幅を一度で。向かない人は、買取や賃貸も比べる</p>
+</div>
+
+<p>首都圏の中古マンションは、在庫が増えて成約が減る局面にあります。<br>
+待つことで有利になる場合もありますが、待っているあいだの費用と、相場の下振れは、売主が負います。<br>
+値下げは、数字を見て、時期と幅を先に決めてから動いてください。<br>
+今の価格がどの水準かを複数社で確かめたいときは、<a href="/satei/">無料売却査定</a>をご利用ください。<br>
+個別のご相談はいつでもお受けしています。</p>
+
+<div class="src-box">参考資料：東日本不動産流通機構「月例マーケットウォッチ サマリーレポート 2026年11月度」（https://www.reins.or.jp/pdf/trend/mw/mw_202611_summary.pdf）、埼玉県「媒介契約に関するQ&amp;A」（https://www.pref.saitama.lg.jp/documents/208895/r7faqbaikai.pdf）、国土交通省 標準媒介契約約款（建設省経動発第二九号）、宅地建物取引業法第34条の2、国税庁 タックスアンサー No.3302「マイホームを売ったときの特例」。保有費、金利、手取りの計算は説明用の仮定による試算です。</div>
