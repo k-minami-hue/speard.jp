@@ -1,6 +1,23 @@
 {
   "results": [
     {
+      "id": "haines-meguro",
+      "name": "ハイネス目黒",
+      "floor": "9階部分",
+      "image": "properties/haines-meguro/01.jpg",
+      "slug": "haines-meguro",
+      "building": {
+        "pref": "東京都",
+        "city": "目黒区",
+        "town": "下目黒2丁目",
+        "station": "JR山手線・東急目黒線・東京メトロ南北線・都営三田線「目黒」駅 徒歩7分",
+        "built": "1979-10",
+        "units": 128,
+        "floors": 9,
+        "structure": "鉄筋コンクリート造"
+      }
+    },
+    {
       "id": "city-tower-musashikosugi",
       "name": "シティタワー武蔵小杉",
       "floor": "31階部分",
