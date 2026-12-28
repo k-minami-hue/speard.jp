@@ -1,6 +1,21 @@
 {
  "columns": [
   {
+   "id": "chikunen-loan-kikan",
+   "category": "buy",
+   "tags": [
+    "購入編"
+   ],
+   "tag": "購入編",
+   "title": "築年数の古いマンションで住宅ローンはいくらまで組めるか——築年数で変わる返済期間と、築35年・5,000万円の例で見る月々の返済",
+   "date": "2026.12.28",
+   "hero": "/columns/hero/chikunen-loan-kikan.jpg",
+   "thumb": "/columns/hero/chikunen-loan-kikan-thumb.jpg",
+   "file": "columns/purchase/column_chikunen_loan_kikan.html",
+   "description": "築年数が古いマンションは、住宅ローンの返済期間が短くなることがあります。築35年・5,000万円の例で、12年・25年・35年の月々の返済を計算し、フラット35の条件と期間が短いときの選択肢を整理しました。",
+   "seo_title": "築古マンションの住宅ローン　築年数と返済期間の関係"
+  },
+  {
    "id": "nesage-timing",
    "category": "sell",
    "tags": [
