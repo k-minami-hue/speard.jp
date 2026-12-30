@@ -1,6 +1,21 @@
 {
  "columns": [
   {
+   "id": "inspection-mansion",
+   "category": "buy",
+   "tags": [
+    "購入編"
+   ],
+   "tag": "購入編",
+   "title": "中古マンションの購入前にインスペクションは必要か——建物状況調査でわかることと、わからないことを8万円の費用の例で比べる",
+   "date": "2026.12.30",
+   "hero": "/columns/hero/inspection-mansion.jpg",
+   "thumb": "/columns/hero/inspection-mansion-thumb.jpg",
+   "file": "columns/purchase/column_inspection_mansion.html",
+   "description": "中古マンションのインスペクション（建物状況調査）で分かることと分からないことを整理。宅建業法で業者に義務があるのは説明まで。6,000万円の例で、調査費8万円と水漏れの補修費を比べ、入れる時期と入れなくてよい場合も解説します。",
+   "seo_title": "マンションのインスペクション　建物状況調査は必要か"
+  },
+  {
    "id": "chikunen-loan-kikan",
    "category": "buy",
    "tags": [
