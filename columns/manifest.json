@@ -1,6 +1,21 @@
 {
  "columns": [
   {
+   "id": "chikuko-baikyaku",
+   "category": "sell",
+   "tags": [
+    "売却編"
+   ],
+   "tag": "売却編",
+   "title": "築40年のマンションは売れるか——買い手のローン期間と管理資料で決まる価格を、2,800万円で売り出す例で計算する",
+   "date": "2027.01.01",
+   "hero": "/columns/hero/chikuko-baikyaku.jpg",
+   "thumb": "/columns/hero/chikuko-baikyaku-thumb.jpg",
+   "file": "columns/sale/column_chikuko_baikyaku.html",
+   "description": "築40年のマンションは売れます。価格を決めるのは、買い手のローンの返済期間と管理資料です。毎月8万円返せる買い手が借りられる額は期間で649万円から2,834万円まで変わります。2,600万円の仲介と買取の手取りの差も計算します。",
+   "seo_title": "築40年のマンションは売れる？買い手のローンと手取り"
+  },
+  {
    "id": "inspection-mansion",
    "category": "buy",
    "tags": [
